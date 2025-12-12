@@ -13,3 +13,4 @@ Recommended dimensions: 200x80px or similar aspect ratio
 Format: PNG with transparent background (preferred) or JPG
 
 
+

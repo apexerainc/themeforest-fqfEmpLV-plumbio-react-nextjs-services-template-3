@@ -10,9 +10,6 @@ import Testimonials from "./_components/index/Testimonials"
 import NewsLayout from "./_components/index/NewsLayout"
 import Partners from "./_components/index/Partners"
 export default function Home() {
-	// #region agent log
-	if (typeof window !== 'undefined') { fetch('http://127.0.0.1:7242/ingest/864fced6-35ad-42e1-a261-2a5ceacb9f8f',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'page.js:12',message:'Home page render start',data:{},timestamp:Date.now(),sessionId:'debug-session',runId:'run1',hypothesisId:'C'})}).catch(()=>{}); }
-	// #endregion
 	return (
 		<main id="tt-pageContent" className="overflow-hidden">
 			<MainSlider />

@@ -55,19 +55,9 @@ export const viewport = {
 //Script
 import Script from 'next/script';
 export default function RootLayout({ children }) {
-  // #region agent log
-  if (typeof window !== 'undefined') { fetch('http://127.0.0.1:7242/ingest/864fced6-35ad-42e1-a261-2a5ceacb9f8f',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'layout.js:57',message:'RootLayout render start',data:{hasInter:!!inter,hasMulish:!!mulish,hasRaleway:!!raleway,hasFontIcons:!!fontIcons},timestamp:Date.now(),sessionId:'debug-session',runId:'run1',hypothesisId:'A'})}).catch(()=>{}); }
-  // #endregion
   return (
     <html lang="en">
-      <body 
-        className={`${inter.variable} ${mulish.variable} ${raleway.variable} ${fontIcons.variable}`}
-        onError={(e) => {
-          // #region agent log
-          fetch('http://127.0.0.1:7242/ingest/864fced6-35ad-42e1-a261-2a5ceacb9f8f',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'layout.js:60',message:'Body error event',data:{error:String(e)},timestamp:Date.now(),sessionId:'debug-session',runId:'run1',hypothesisId:'C'})}).catch(()=>{});
-          // #endregion
-        }}
-      >
+      <body className={`${inter.variable} ${mulish.variable} ${raleway.variable} ${fontIcons.variable}`}>
 			<Header />
 			<GlobalState>
 				{children}
@@ -79,27 +69,7 @@ export default function RootLayout({ children }) {
 			<Script 
 				src="/js/global-main.js" 
 				strategy='lazyOnload'
-				onError={(e) => {
-					// #region agent log
-					fetch('http://127.0.0.1:7242/ingest/864fced6-35ad-42e1-a261-2a5ceacb9f8f',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'layout.js:69',message:'Script load error',data:{error:String(e),src:'../js/global-main.js'},timestamp:Date.now(),sessionId:'debug-session',runId:'run1',hypothesisId:'A'})}).catch(()=>{});
-					// #endregion
-				}}
-				onLoad={() => {
-					// #region agent log
-					fetch('http://127.0.0.1:7242/ingest/864fced6-35ad-42e1-a261-2a5ceacb9f8f',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'layout.js:69',message:'Script loaded successfully',data:{src:'../js/global-main.js'},timestamp:Date.now(),sessionId:'debug-session',runId:'run1',hypothesisId:'A'})}).catch(()=>{});
-					// #endregion
-				}}
 			/>
-			<Script id="error-handler" strategy="afterInteractive">
-				{`
-					window.addEventListener('error', function(e) {
-						fetch('http://127.0.0.1:7242/ingest/864fced6-35ad-42e1-a261-2a5ceacb9f8f',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'global-error-handler',message:'Global JavaScript error',data:{message:e.message,filename:e.filename,lineno:e.lineno,colno:e.colno,error:String(e.error)},timestamp:Date.now(),sessionId:'debug-session',runId:'run1',hypothesisId:'C'})}).catch(()=>{});
-					});
-					window.addEventListener('unhandledrejection', function(e) {
-						fetch('http://127.0.0.1:7242/ingest/864fced6-35ad-42e1-a261-2a5ceacb9f8f',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'global-error-handler',message:'Unhandled promise rejection',data:{reason:String(e.reason)},timestamp:Date.now(),sessionId:'debug-session',runId:'run1',hypothesisId:'C'})}).catch(()=>{});
-					});
-				`}
-			</Script>
       </body>
     </html>
   )
