@@ -16,13 +16,13 @@ const infoBox = [
 		id: 1,
 		icon: 'icon-786204',
 		title: 'Head Office:',
-		content: '12323 NE 99th St, Suite 123, Vancouver, WA 98682'
+		content: '1000 Caruso Blvd #425C, Slidell, LA 70461'
 	},
 	{
 		id: 2,
 		icon: 'icon-126509',
 		title: 'Phone Numbers:',
-		address: '(360) 218-2885'
+		address: '(985) 718-5243'
 	},
 	{
 		id: 3,
@@ -70,7 +70,7 @@ const ToggleBarLayout = ({onClickClose, onClickModal}) => {
                     </svg>
                 </div>
 				<div className={`${styles.toggleBar__logo_text}`}>
-					Pilot Plumbing & Drain
+					Rescue Restoration
 				</div>
             </div>
             <p className={`toggleBar__objHidden_mobile relative ${styles.logo_popup_info}`}>
