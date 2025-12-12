@@ -42,8 +42,8 @@ const fontIcons = localFont({
 	adjustFontFallback: false,
 });
 export const metadata = {
-  title: 'Pilot Plumbing and Drain - Vancouver, WA & Portland, OR',
-  description: 'Family-owned plumbing services in Vancouver, WA and Portland, OR. 24-hour emergency service covering Clark, Cowlitz, Multnomah, Clackamas, and Washington Counties.'
+  title: 'Rescue Restoration - Professional Disaster Recovery Services in Slidell, LA',
+  description: 'Professional restoration services in Slidell, LA. Fire, water, and mold damage restoration. Emergency assistance, home damage restoration, and cleanup services. We work with insurance companies and provide free estimates.'
 };
 export const viewport = {
 	themeColor: '#0c4c93',
@@ -66,7 +66,10 @@ export default function RootLayout({ children }) {
 				<Footer />
 				<ButtonScrollUp />
 			</Suspense>
-			<Script src="../js/global-main.js" strategy='lazyOnload' />
+			<Script 
+				src="/js/global-main.js" 
+				strategy='lazyOnload'
+			/>
       </body>
     </html>
   )

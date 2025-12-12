@@ -16,9 +16,9 @@ export default function Services() {
 				<div className="container__fluid">
 					<SectionTitle
 						dataSubtitle="our services"
-						dataTitle={"Services Can You Depend on  When You Call Us"}
+						dataTitle={"Water Damage Restoration Services in Slidell, LA"}
 						dataTextUnder="Services"
-						dataText="We know that looking for plumbing services can be somewhat of a minefield, especially if you&apos;ve sprung a leak or had a breakdown"
+						dataText="Water damage can happen in minutes and cause extensive damage. Our certified water damage restoration specialists are available 24/7 to quickly extract water, dry your property, and prevent mold growth."
 						dataAddClass="text-center"
 						dataMaxWidth="600px"
 					/>

@@ -18,92 +18,84 @@
         "path": "/services",
         "childrens": [
             {
-                "title": "Residential Services",
+                "title": "Water Damage Restoration",
                 "path": "/services/services__residential",
 				"childrens": [
                     {
-                        "title": "Plumbing Repairs & Installation",
-                        "path": "/not-found"
+                        "title": "Water Extraction & Drying",
+                        "path": "/services/services__residential"
                     },
                     {
-                        "title": "Drain & Sewer Cleaning/Replacement",
-                        "path": "/not-found"
+                        "title": "Flood Damage Restoration",
+                        "path": "/services/services__residential"
                     },
                     {
-                        "title": "Water Heaters",
-                        "path": "/not-found"
+                        "title": "Burst Pipe Water Damage",
+                        "path": "/services/services__residential"
                     },
 					{
-                        "title": "Water Line Installation",
-                        "path": "/not-found"
+                        "title": "Mold Prevention & Remediation",
+                        "path": "/services/services__residential"
                     },
 					{
-                        "title": "Sump & Sewage Pumps",
-                        "path": "/not-found"
+                        "title": "Content Restoration",
+                        "path": "/services/services__residential"
                     }
                 ]
             },
             {
-                "title": "Commercial Services",
+                "title": "Residential Water Damage",
                 "path": "/services/services__commercial",
 				"childrens": [
                     {
-                        "title": "Commercial Kitchens",
-                        "path": "/not-found"
+                        "title": "Residential Water Extraction",
+                        "path": "/services/services__commercial"
                     },
                     {
-                        "title": "Commercial Bathrooms",
-                        "path": "/not-found"
+                        "title": "Home Flooding Restoration",
+                        "path": "/services/services__commercial"
                     },
                     {
-                        "title": "Water & Sewer Pipes & Lines",
-                        "path": "/not-found"
+                        "title": "Basement Water Damage",
+                        "path": "/services/services__commercial"
                     },
 					{
-                        "title": "Leak Detection & Repair",
-                        "path": "/not-found"
+                        "title": "Roof Leak Water Damage",
+                        "path": "/services/services__commercial"
                     },
 					{
-                        "title": "Industrial Plumbing",
-                        "path": "/not-found"
+                        "title": "Appliance Leak Restoration",
+                        "path": "/services/services__commercial"
                     }
                 ]
             },
             {
-                "title": "Emergency Services",
+                "title": "Emergency Water Damage",
                 "path": "/services/services__emergency",
 				"childrens": [
                     {
-                        "title": "Sewer line stoppages",
-                        "path": "/not-found"
+                        "title": "24/7 Emergency Water Extraction",
+                        "path": "/services/services__emergency"
                     },
                     {
-                        "title": "Burst washing machine hoses",
-                        "path": "/not-found"
+                        "title": "Rapid Water Damage Response",
+                        "path": "/services/services__emergency"
                     },
                     {
-                        "title": "Kitchen and bathroom drain clogs",
-                        "path": "/not-found"
+                        "title": "Immediate Water Removal",
+                        "path": "/services/services__emergency"
                     },
 					{
-                        "title": "Leaky pipes",
-                        "path": "/not-found"
+                        "title": "Emergency Drying Services",
+                        "path": "/services/services__emergency"
                     },
 					{
-                        "title": "Overflowing toilets",
-                        "path": "/not-found"
+                        "title": "Insurance Claim Assistance",
+                        "path": "/services/services__emergency"
                     }
                 ]
             }
         ]
-    },
-	{
-        "title": "Price",
-        "path": "/price"
-    },
-	{
-        "title": "FAQ",
-        "path": "/faq"
     },
 	{
         "title": "Blog",
@@ -112,6 +104,68 @@
 	{
         "title": "Shop",
         "path": "/shop"
+    },
+	{
+        "title": "Service Areas",
+        "path": "/contact-us/coverage",
+        "childrens": [
+            {
+                "title": "Parishes",
+                "path": "#",
+                "childrens": [
+                    {
+                        "title": "St. Tammany Parish",
+                        "path": "/service-areas/st-tammany-parish"
+                    },
+                    {
+                        "title": "Tangipahoa Parish",
+                        "path": "/service-areas/tangipahoa-parish"
+                    },
+                    {
+                        "title": "Washington Parish",
+                        "path": "/service-areas/washington-parish"
+                    }
+                ]
+            },
+            {
+                "title": "Cities",
+                "path": "#",
+                "childrens": [
+                    {
+                        "title": "Slidell",
+                        "path": "/service-areas/slidell"
+                    },
+                    {
+                        "title": "Mandeville",
+                        "path": "/service-areas/mandeville"
+                    },
+                    {
+                        "title": "Covington",
+                        "path": "/service-areas/covington"
+                    },
+                    {
+                        "title": "Pearl River",
+                        "path": "/service-areas/pearl-river"
+                    },
+                    {
+                        "title": "Lacombe",
+                        "path": "/service-areas/lacombe"
+                    },
+                    {
+                        "title": "Hammond",
+                        "path": "/service-areas/hammond"
+                    },
+                    {
+                        "title": "Ponchatoula",
+                        "path": "/service-areas/ponchatoula"
+                    }
+                ]
+            },
+            {
+                "title": "All Locations",
+                "path": "/contact-us/coverage"
+            }
+        ]
     },
 	{
         "title": "Contact Us",

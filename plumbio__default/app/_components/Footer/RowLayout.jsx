@@ -5,17 +5,17 @@ const LayoutHolder = () => (
 	<>
 		<div className={`${styles.rowLayout} f-logo-layout text-center no-resize-text`}>
 			<a href="index.html" className={`${styles.fLogo} inline-flex`}>
-				<Image
-					src='/images/f-logo.png'
-					width={146}
-					height={102}
-					quality={0}
-					alt='Pilot Plumbing and Drain'
-				/>
-			</a>
-			<p>
-				Family-owned and operated plumbing services serving Vancouver, WA to Portland, OR. We provide courteous, professional residential and commercial plumbing with 24-hour emergency service.
-			</p>
+			<Image
+				src='/images/f-logo.png'
+				width={146}
+				height={102}
+				quality={0}
+				alt='Rescue Restoration'
+			/>
+		</a>
+		<p>
+			Professional restoration services in Slidell, LA. Fire, water, and mold damage restoration. Emergency assistance, home damage restoration, and cleanup services. We work with insurance companies and provide free estimates.
+		</p>
 			<SocialsFooter />
 		</div>
 	</>

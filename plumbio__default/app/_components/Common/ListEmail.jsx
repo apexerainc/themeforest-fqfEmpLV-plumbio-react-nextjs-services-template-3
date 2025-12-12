@@ -3,17 +3,17 @@ const imgData = [
 	{
 		id: 1,
 		title: 'Service Requests',
-		text:'service@pilotplumbingdrain.com',
+		text:'info@rescuerestoration.com',
 	},
 	{
 		id: 2,
-		title: 'Accounts Payable & Receivable',
-		text:'billing@pilotplumbingdrain.com',
+		title: 'Emergency Service',
+		text:'info@rescuerestoration.com',
 	},
 	{
 		id: 3,
-		title: 'Sales Manager & Consulting',
-		text:'info@pilotplumbingdrain.com',
+		title: 'General Inquiries',
+		text:'info@rescuerestoration.com',
 	},
 ];
 const ListEmail = (props) => {

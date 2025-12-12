@@ -17,25 +17,24 @@ import ServicesListAside from '../../_components/ServicesSubPages/ServicesListAs
 import {ReasonsListData} from "../../_components/Services/AsideReasonsListData";
 import {ComercialListData} from "../../_components/ServicesCommercial/ComercialListData";
 import {dataServicesInclude} from '../../_components/ServicesCommercial/ServicesIncludeData';
-import imageLayout from '../../../public/images/services/services_img01.jpg';
 
 export default function ServicesCommercial() {
 	return (
 		<>
-			<PageTitle dataTitle="Commercial Services" />
-			<main id="tt-pageContent" className="overflow-hidden">
-					<div className="section__indent ">
-						<div className="container container__fluid-xl">
-							<div className="md:flex md:gap-[30px] lg:gap-[60px] no-resize-text">
-								<div className="lg:basis-2/3 md:basis-7/12">
-									<SectionTitle
-										dataSubtitle="commercial services"
-										dataTitle="Need a Plumber for Your Commercial Property?"
-										dataMaxWidth="630px"
-									/>
+		<PageTitle dataTitle="Fire Damage Restoration" />
+		<main id="tt-pageContent" className="overflow-hidden">
+				<div className="section__indent ">
+					<div className="container container__fluid-xl">
+						<div className="md:flex md:gap-[30px] lg:gap-[60px] no-resize-text">
+							<div className="lg:basis-2/3 md:basis-7/12">
+								<SectionTitle
+									dataSubtitle="fire damage restoration"
+									dataTitle="Professional Fire Damage Restoration Services"
+									dataMaxWidth="630px"
+								/>
 									<div className="leading-none">
 										<Image
-											src={imageLayout}
+											src="/images/services/services_img01.jpg"
 											width={735}
 											height={511}
 											quality={0}
@@ -43,71 +42,49 @@ export default function ServicesCommercial() {
 											alt='commercial services'
 										/>
 									</div>
-									<p className={`${styles.indent__top2}`}>
-										Whether you are a property manager, a real estate developer, or a commercial building owner, you are likely aware of just how important the plumbing system is to the operations of your property. When something stops working properly, it can create difficulty and stress for everyone involved. This is not the ideal situation, but if it occurs, we can guide you through it effectively and efficiently.
-									</p>
-									<h4 className="ttsubtitle ttsubtitle__top">Industries We Work Across are:</h4>
-									<p>
-									From hotels to schools, we serves all sizes and types of commercial locations. We have the necessary equipment and training to provide top-quality services wherever you need them.
-									</p>
-									<div className="sm:flex sm:gap-[30px] mt-[20px]">
-										<div className="sm:basis-1/2">
-											<ul className="list__type1">
-												<li><a href="#">Shopping Centres</a></li>
-												<li><a href="#">Secure Data Centres</a></li>
-												<li><a href="#">Business Parks</a></li>
-												<li><a href="#">Retirement Living</a></li>
-												<li><a href="#">Schools</a></li>
-												<li><a href="#">Commercial Real Estate Property </a></li>
-											</ul>
-										</div>
-										<div className="sm:basis-1/2">
-											<ul className="list__type1">
-												<li><a href="#">Restaurants and Catering</a></li>
-												<li><a href="#">Manufacturing Business’s</a></li>
-												<li><a href="#">Retail</a></li>
-												<li><a href="#">Aged Care</a></li>
-												<li><a href="#">Hospitals</a></li>
-												<li><a href="#">Prisons</a></li>
-											</ul>
-										</div>
-									</div>
-									<h4 className="ttsubtitle ttsubtitle__top">Extensive Experience for Plumbing</h4>
-									<p>
-										Customers love us for our quality craftsmanship, our professionalism, and our dedication to knowing and meeting all necessary plumbing codes to keep everyone safe. We take on all types of new commercial plumbing projects, including additions and renovations, new construction installations, and new multi-family installations. For a new construction, we handle plumbing services such as:
-									</p>
+								<p className={`${styles.indent__top2}`}>
+									Fire damage can be devastating to both residential and commercial properties. The aftermath of a fire requires immediate professional attention to prevent further damage from smoke, soot, and water used to extinguish the flames. Our certified fire damage restoration team provides comprehensive services to restore your property to its pre-fire condition. We work with property managers, business owners, and homeowners to ensure a complete restoration process.
+								</p>
+								<h4 className="ttsubtitle ttsubtitle__top">Comprehensive Fire Damage Restoration</h4>
+								<p>
+								From initial assessment to final restoration, we handle all aspects of fire damage cleanup. Our certified technicians use specialized equipment and techniques to remove smoke, soot, and odors, and restore both the structure and contents of your property. We serve all types of properties including residential homes, commercial buildings, and industrial facilities.
+								</p>
+								<h4 className="ttsubtitle ttsubtitle__top">Our Fire Damage Restoration Services Include:</h4>
+								<p>
+									Our experienced team provides complete fire damage restoration services. We understand that every fire is different, and we tailor our approach to your specific situation. Our services include:
+								</p>
 									<ListWithTitle
 										dataLayout={dataServicesInclude}
 										dataAddClass="grid md-max:gap-[16px] md:gap-[16px] indent__top"
 									/>
-									<PromoLayout
-										dataText="Request a bid for your next residential plumbing project from our professional, experienced plumbing company today!"
-										dataScrImg="../images/services/promo01-img01.png"
-										dataScrImg2="../images/services/promo01-img01.webp"
-									/>
+								<PromoLayout
+									dataText="Contact us today for a free estimate on fire damage restoration. We're available 24/7 for emergency response!"
+									dataScrImg="../images/services/promo01-img01.png"
+									dataScrImg2="../images/services/promo01-img01.webp"
+								/>
 								</div>
-								<div className={`${styles.aside__wrapper} lg:basis-1/3 md:basis-5/12 md-max:mt-[40px] sm-max:mt-[35px] no-resize-text`}>
-									<div>
-										<div className={`ttsubtitle`}>
-											Commercial Services
-										</div>
-										<div className={`${styles.aside__content}`}>
-											<ServicesListAside dataList={ComercialListData} />
-										</div>
+							<div className={`${styles.aside__wrapper} lg:basis-1/3 md:basis-5/12 md-max:mt-[40px] sm-max:mt-[35px] no-resize-text`}>
+								<div>
+									<div className={`ttsubtitle`}>
+										Fire Damage Services
 									</div>
-									<div>
-										<div className={`ttsubtitle`}>
-											Ask Question
-										</div>
-										<div className={`${styles.aside__content}`}>
-											<FormAside />
-										</div>
+									<div className={`${styles.aside__content}`}>
+										<ServicesListAside dataList={ComercialListData} />
 									</div>
-									<PromoAside
-										dataTitle="Book A Plumber Now!"
-										dataText="Get a Free, No-Obligation Quote Today"
-										dataTelefon="123-456-789"
-									/>
+								</div>
+								<div>
+									<div className={`ttsubtitle`}>
+										Ask Question
+									</div>
+									<div className={`${styles.aside__content}`}>
+										<FormAside />
+									</div>
+								</div>
+								<PromoAside
+									dataTitle="Emergency Response Available!"
+									dataText="Get a Free, No-Obligation Estimate Today"
+									dataTelefon="(985) 718-5243"
+								/>
 									<BoxListAside
 										dataTitle={"6 Different Reasons \n You Should Hire Us"}
 										dataList={ReasonsListData}
