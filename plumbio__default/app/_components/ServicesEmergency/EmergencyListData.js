@@ -1,34 +1,34 @@
 export const EmergencyListData = [
 	{
 		id: 1,
-		text: `Hot Water System Replacement`
+		text: `24/7 Emergency Response`
 	},
 	{
 		id: 2,
-		text: `Hot Water System Repairs`
+		text: `Rapid Damage Assessment`
 	},
 	{
 		id: 3,
-		text: `Unblocking Toilet Drains`
+		text: `Immediate Mitigation Services`
 	},
 	{
 		id: 4,
-		text: `Unblocking Bathroom Drains`
+		text: `Emergency Water Removal`
 	},
 	{
 		id: 5,
-		text: `Toilet Repairs`
+		text: `Board-Up & Tarp Services`
 	},
 	{
 		id: 6,
-		text: `Leaking Tap Repairs`
+		text: `Storm Damage Response`
 	},
 	{
 		id: 7,
-		text: `Burst Pipes, Leaking Pipes`
+		text: `Fire Damage Emergency Cleanup`
 	},
 	{
 		id: 8,
-		text: `Gas Fitting`
+		text: `Insurance Coordination`
 	},
 ];

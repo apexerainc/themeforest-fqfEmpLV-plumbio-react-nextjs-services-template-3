@@ -25,10 +25,10 @@ function CoverageLayout(props){
 									dataAddClass="blocktitle__left blocktitle__topNone"
 								/>
 								<strong className="base__color relative">
-									Our multiple service locations make it easy to deliver prompt – Same Day Service.
+									We provide fast emergency water damage restoration services throughout Slidell, LA and surrounding areas.
 								</strong>
 								<p className="indent__top">
-									Working with a trusted company to provide you with plumbing and HVAC services can go a long way towards helping you feel confident in the quality of the pipes, sewer lines, and heating and cooling system in your home or business. We are proud to offer our services to the following communities:
+									Working with a trusted water damage restoration company ensures your property is quickly restored after water damage. We are proud to offer 24/7 emergency water extraction, drying, and complete restoration services to the following communities in Louisiana:
 								</p>
 							</div>
                         </div>

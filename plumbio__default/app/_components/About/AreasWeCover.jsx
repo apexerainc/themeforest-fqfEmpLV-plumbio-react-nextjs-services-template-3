@@ -64,7 +64,7 @@ const CaruselCoupon = () => {
 							</ul>
 						</div>
 						<p className={`${styles.location__text} no-resize-text`}>
-							Pilot Plumbing and Drain proudly serves the Vancouver, WA to Portland, OR area. Our family-owned company provides trusted residential and commercial plumbing services with 24-hour emergency support across all listed counties.
+							Rescue Restoration proudly serves Slidell, LA and surrounding areas throughout St. Tammany, Tangipahoa, and Washington Parishes. Our certified water damage restoration specialists provide 24/7 emergency water extraction and complete restoration services for residential and commercial properties.
 						</p>
 						<Link
 							href="contact-us/coverage"

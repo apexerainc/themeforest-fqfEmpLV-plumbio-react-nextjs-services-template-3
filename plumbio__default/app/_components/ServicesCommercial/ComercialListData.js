@@ -1,34 +1,34 @@
 export const ComercialListData = [
 	{
 		id: 1,
-		text: `Preventive Maintenance`
+		text: `Fire Damage Restoration`
 	},
 	{
 		id: 2,
-		text: `Drain Cleaning Service`
+		text: `Smoke & Soot Removal`
 	},
 	{
 		id: 3,
-		text: `Sewer Installations`
+		text: `Odor Elimination`
 	},
 	{
 		id: 4,
-		text: `Pipe Repairs and Installations`
+		text: `Structural Repairs`
 	},
 	{
 		id: 5,
-		text: `Hot Water Heating Systems`
+		text: `Content Cleaning & Restoration`
 	},
 	{
 		id: 6,
-		text: `Sewer Repairs`
+		text: `Commercial Fire Cleanup`
 	},
 	{
 		id: 7,
-		text: `New Construction Installations`
+		text: `Board-Up & Tarp Services`
 	},
 	{
 		id: 8,
-		text: `Fixture Installation and Repairs`
+		text: `Insurance Documentation`
 	},
 ];

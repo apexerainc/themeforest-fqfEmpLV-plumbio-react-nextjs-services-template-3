@@ -4,14 +4,14 @@
 export const InformationData = [
 	{
 		id: 1,
-		text: '12323 NE 99th St, Suite 123, Vancouver, WA 98682',
+		text: '1000 Caruso Blvd #425C, Slidell, LA 70461',
 		addclass: 'visible-xl',
 	},
 	{
 		id: 2,
 		title:'E-mail us:',
-		text:'service@pilotplumbingdrain.com',
-		link:'mailto:service@pilotplumbingdrain.com',
+		text:'info@rescuerestoration.com',
+		link:'mailto:info@rescuerestoration.com',
 		addclass: 'visible-xl',
 	},
 	{
