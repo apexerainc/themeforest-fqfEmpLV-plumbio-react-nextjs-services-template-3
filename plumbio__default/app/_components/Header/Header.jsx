@@ -13,6 +13,9 @@ import Button from '../Common/Button'
 const Modal = lazy(() => import('../Common/Modal'))
 const FormModal = lazy(() => import('../Common/FormModal'))
 const Header = () => {
+	// #region agent log
+	if (typeof window !== 'undefined') { fetch('http://127.0.0.1:7242/ingest/864fced6-35ad-42e1-a261-2a5ceacb9f8f',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'Header.jsx:15',message:'Header render start',data:{hasStyles:!!styles},timestamp:Date.now(),sessionId:'debug-session',runId:'run1',hypothesisId:'C'})}).catch(()=>{}); }
+	// #endregion
 	const [openModal, setOpenModal] = useState(false);
 	return (
 		<>

@@ -36,18 +36,18 @@ const AboutCompany = () => {
 						</div>
 					</div>
 					<div className={`${styles.col__content} sm:basis-1/2 md:basis-1/2 lg:basis-1/2`}>
-						<SectionTitle
-							dataSubtitle="about company"
-							dataTitle="Family-Owned Plumbing Services"
-							dataAddClass="blocktitle__topNone"
-						/>
-						<div className={`${styles.custom__width}`}>
-							<strong className="base__color">
-								Pilot Plumbing and Drain serves Vancouver, WA to Portland, OR with professional, reliable plumbing solutions for residential and commercial clients.
-							</strong>
-							<p>
-								As a family-owned and operated business, we provide quality plumbing service with a personal touch. Our 24-hour emergency service ensures we're always available when you need us most. Licensed in both Oregon (CCB 206927) and Washington (PILOTPD792P8), we deliver exceptional service at competitive prices.
-							</p>
+					<SectionTitle
+						dataSubtitle="about company"
+						dataTitle="Professional Disaster Recovery Services"
+						dataAddClass="blocktitle__topNone"
+					/>
+					<div className={`${styles.custom__width}`}>
+						<strong className="base__color">
+							Rescue Restoration serves Slidell, LA and surrounding areas with professional, reliable disaster recovery and restoration solutions for residential and commercial clients.
+						</strong>
+						<p>
+							We provide comprehensive restoration services for fire, water, and mold damage. Our certified technicians offer emergency assistance, home damage restoration, and cleanup services. We work directly with insurance companies to make the process seamless for you. With 24-hour emergency service, we&apos;re always available when disaster strikes. Contact us today for a free estimate.
+						</p>
 							<div className={styles.signature__indent}>
 								<Signature
 									dataSrcImg="/images/signature-img01.png"
