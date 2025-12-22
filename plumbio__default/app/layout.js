@@ -42,8 +42,8 @@ const fontIcons = localFont({
 	adjustFontFallback: false,
 });
 export const metadata = {
-  title: 'Pilot Plumbing and Drain - Vancouver, WA & Portland, OR',
-  description: 'Family-owned plumbing services in Vancouver, WA and Portland, OR. 24-hour emergency service covering Clark, Cowlitz, Multnomah, Clackamas, and Washington Counties.'
+  title: 'Rapid Water Damage Restoration - Vancouver, WA & Portland, OR',
+  description: 'Family-owned water damage restoration services in Vancouver, WA and Portland, OR. 24-hour emergency service covering Clark, Cowlitz, Multnomah, Clackamas, and Washington Counties.'
 };
 export const viewport = {
 	themeColor: '#0c4c93',

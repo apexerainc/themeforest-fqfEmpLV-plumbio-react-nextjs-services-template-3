@@ -6,13 +6,13 @@ export const dataServices = [
 		icon: 'icon-2373426',
 		srcLink: '/services/services__residential',
 		srcimg: '/images/imgbox-inner__img01.jpg',
-		text: 'Keep it as comfortable as possible by making sure your plumbing system is working at its best. Hereʼs just a sampling of the services we provide for our customers.',
+		text: 'Keep it as comfortable as possible by making sure your property is quickly restored after water damage. Hereʼs just a sampling of the services we provide for our customers.',
 		list: [
-				'Plumbing Repairs & Installation',
-				'Drain & Sewer Cleaning/Replacement',
-				'Water Heaters',
-				'Water Line Installation',
-				'Sump & Sewage Pumps',
+				'Water Extraction & Removal',
+				'Structural Drying & Dehumidification',
+				'Mold Remediation',
+				'Flood Damage Restoration',
+				'Emergency Water Cleanup',
 		]
 	},
 	{
@@ -22,13 +22,13 @@ export const dataServices = [
 		icon: 'icon-2321397',
 		srcLink: '/services/services__commercial',
 		srcimg: '/images/imgbox-inner__img02.jpg',
-		text: 'Commercial plumbing is a top priority for our company and we make sure our plumbers have all the latest training and tools to get the job done.',
+		text: 'Commercial water damage restoration is a top priority for our company and we make sure our specialists have all the latest training and tools to get the job done.',
 		list: [
-			'Commercial Kitchens',
-			'Commercial Bathrooms',
-			'Water & Sewer Pipes & Lines',
-			'Leak Detection & Repair',
-			'Industrial Plumbing',
+			'Commercial Property Restoration',
+			'Industrial Water Damage',
+			'Office Building Recovery',
+			'Water Damage Assessment',
+			'Business Continuity Services',
 		]
 	},
 	{
@@ -38,13 +38,13 @@ export const dataServices = [
 		icon: 'icon-900667',
 		srcLink: '/services/services__emergency',
 		srcimg: '/images/imgbox-inner__img03.jpg',
-		text: 'No matter what type of service you need, you can call us 24/7. Our plumbing contractors make emergency calls and are even available to work on holidays.',
+		text: 'No matter what type of service you need, you can call us 24/7. Our restoration specialists make emergency calls and are even available to work on holidays.',
 		list: [
-			'Sewer line stoppages',
-			'Burst washing machine hoses',
-			'Kitchen and bathroom drain clogs',
-			'Leaky pipes',
-			'Overflowing toilets',
+			'Burst pipe flooding',
+			'Sewage backup cleanup',
+			'Storm and flood damage',
+			'Ceiling and wall water damage',
+			'Basement flooding',
 		]
 	}
 ];

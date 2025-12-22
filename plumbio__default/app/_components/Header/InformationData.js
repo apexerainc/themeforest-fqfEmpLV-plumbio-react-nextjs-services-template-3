@@ -10,8 +10,8 @@ export const InformationData = [
 	{
 		id: 2,
 		title:'E-mail us:',
-		text:'service@pilotplumbingdrain.com',
-		link:'mailto:service@pilotplumbingdrain.com',
+		text:'service@rapidwaterdamage.com',
+		link:'mailto:service@rapidwaterdamage.com',
 		addclass: 'visible-xl',
 	},
 	{

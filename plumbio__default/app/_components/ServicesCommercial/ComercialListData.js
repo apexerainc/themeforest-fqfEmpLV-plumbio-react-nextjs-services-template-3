@@ -1,34 +1,34 @@
 export const ComercialListData = [
 	{
 		id: 1,
-		text: `Preventive Maintenance`
+		text: `Commercial Water Extraction`
 	},
 	{
 		id: 2,
-		text: `Drain Cleaning Service`
+		text: `Large-Scale Dehumidification`
 	},
 	{
 		id: 3,
-		text: `Sewer Installations`
+		text: `Office Building Restoration`
 	},
 	{
 		id: 4,
-		text: `Pipe Repairs and Installations`
+		text: `Industrial Facility Recovery`
 	},
 	{
 		id: 5,
-		text: `Hot Water Heating Systems`
+		text: `Warehouse Water Damage`
 	},
 	{
 		id: 6,
-		text: `Sewer Repairs`
+		text: `Retail Space Restoration`
 	},
 	{
 		id: 7,
-		text: `New Construction Installations`
+		text: `Business Continuity Planning`
 	},
 	{
 		id: 8,
-		text: `Fixture Installation and Repairs`
+		text: `Document & Equipment Recovery`
 	},
 ];

@@ -1,34 +1,34 @@
 export const ServicesListData = [
 	{
 		id: 1,
-		text: `Drain Cleaning & Installation`
+		text: `Water Extraction & Removal`
 	},
 	{
 		id: 2,
-		text: `Faucet Repair & Installation`
+		text: `Structural Drying Services`
 	},
 	{
 		id: 3,
-		text: `Water Heater Repair & Installation`
+		text: `Mold Remediation & Prevention`
 	},
 	{
 		id: 4,
-		text: `Sink Repair & Installation`
+		text: `Dehumidification Services`
 	},
 	{
 		id: 5,
-		text: `Grease Trap Installation`
+		text: `Flood Damage Cleanup`
 	},
 	{
 		id: 6,
-		text: `Piping Repair & Installation`
+		text: `Ceiling & Wall Water Damage`
 	},
 	{
 		id: 7,
-		text: `Sewer Line Repair & Installation`
+		text: `Basement Flooding Restoration`
 	},
 	{
 		id: 8,
-		text: `Toilet Repair & Installation`
+		text: `Content Restoration & Storage`
 	},
 ];
