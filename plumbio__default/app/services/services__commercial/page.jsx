@@ -30,7 +30,7 @@ export default function ServicesCommercial() {
 								<div className="lg:basis-2/3 md:basis-7/12">
 									<SectionTitle
 										dataSubtitle="commercial services"
-										dataTitle="Need a Plumber for Your Commercial Property?"
+										dataTitle="Need Water Damage Restoration for Your Commercial Property?"
 										dataMaxWidth="630px"
 									/>
 									<div className="leading-none">
@@ -44,7 +44,7 @@ export default function ServicesCommercial() {
 										/>
 									</div>
 									<p className={`${styles.indent__top2}`}>
-										Whether you are a property manager, a real estate developer, or a commercial building owner, you are likely aware of just how important the plumbing system is to the operations of your property. When something stops working properly, it can create difficulty and stress for everyone involved. This is not the ideal situation, but if it occurs, we can guide you through it effectively and efficiently.
+										Whether you are a property manager, a real estate developer, or a commercial building owner, you are likely aware of just how critical rapid water damage response is to the operations of your property. When water damage occurs, it can create difficulty and stress for everyone involved. This is not the ideal situation, but if it occurs, we can guide you through it effectively and efficiently.
 									</p>
 									<h4 className="ttsubtitle ttsubtitle__top">Industries We Work Across are:</h4>
 									<p>
@@ -72,16 +72,16 @@ export default function ServicesCommercial() {
 											</ul>
 										</div>
 									</div>
-									<h4 className="ttsubtitle ttsubtitle__top">Extensive Experience for Plumbing</h4>
+									<h4 className="ttsubtitle ttsubtitle__top">Extensive Experience for Water Damage Restoration</h4>
 									<p>
-										Customers love us for our quality craftsmanship, our professionalism, and our dedication to knowing and meeting all necessary plumbing codes to keep everyone safe. We take on all types of new commercial plumbing projects, including additions and renovations, new construction installations, and new multi-family installations. For a new construction, we handle plumbing services such as:
+										Customers love us for our quality craftsmanship, our professionalism, and our dedication to following all necessary restoration standards to keep everyone safe. We take on all types of commercial water damage projects, including emergency extraction, structural drying, and complete property restoration. For water damage restoration, we handle services such as:
 									</p>
 									<ListWithTitle
 										dataLayout={dataServicesInclude}
 										dataAddClass="grid md-max:gap-[16px] md:gap-[16px] indent__top"
 									/>
 									<PromoLayout
-										dataText="Request a bid for your next residential plumbing project from our professional, experienced plumbing company today!"
+										dataText="Request a bid for your next commercial water damage restoration project from our professional, experienced restoration company today!"
 										dataScrImg="../images/services/promo01-img01.png"
 										dataScrImg2="../images/services/promo01-img01.webp"
 									/>
@@ -104,7 +104,7 @@ export default function ServicesCommercial() {
 										</div>
 									</div>
 									<PromoAside
-										dataTitle="Book A Plumber Now!"
+										dataTitle="Book Restoration Service Now!"
 										dataText="Get a Free, No-Obligation Quote Today"
 										dataTelefon="123-456-789"
 									/>

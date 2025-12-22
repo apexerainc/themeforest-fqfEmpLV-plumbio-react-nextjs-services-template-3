@@ -28,7 +28,7 @@ export default function ServicesEmergency() {
 						<div className="lg:basis-2/3 md:basis-7/12 no-resize-text">
 							<SectionTitle
 								dataSubtitle="emergency services"
-								dataTitle="Our 24-Hour Commercial Emergency Plumbing Services"
+								dataTitle="Our 24-Hour Emergency Water Damage Services"
 								dataMaxWidth="630px"
 							/>
 							<div className="leading-none">
@@ -42,29 +42,29 @@ export default function ServicesEmergency() {
 								/>
 							</div>
 							<p className={`${styles.indent__top2}`}>
-							A plumbing problem can happen with little or no warning. Whether it occurs during business hours, in the middle of the night, or over the weekend, immediate repairs are necessary to avoid a costly disaster. Our team of experienced and professional plumbers are available to provide emergency services to your business anytime, day or night.
+							A water damage emergency can happen with little or no warning. Whether it occurs during business hours, in the middle of the night, or over the weekend, immediate response is necessary to avoid a costly disaster. Our team of experienced and professional restoration specialists are available to provide emergency services to your property anytime, day or night.
 							</p>
-							<h4 className="ttsubtitle ttsubtitle__top">Hot Water System Replacement</h4>
-							<p>No one likes a cold shower! When your hot water system suddenly stops, it&apos;s no surprise that most people want a hot water system repair or replacement as soon as possible! Our 24/7 service is ready to fix your hot water problem. If you notice your home is running out of hot water, you have no hot water or there&apos;s water pooling around the base of your hot water system then you may need to have your hot water service repaired or replaced.</p>
-							<h4 className="ttsubtitle ttsubtitle__top">Unblocking Drains</h4>
-							<p>With over 25 years of knowledge we understand what it takes to unblock your drains and we&apos;re here to help. From major sewer blockages effecting your whole property or a blockage effecting your kitchen sink we have the diagnostic equipment to locate and unblock your drains in a fast and efficient manor, limiting the damage to your property. Whether you&apos;re a residential home with 1 toilet to a retail shopping centre with 100 toilets, we have the expertise and equipment needed to unblock your drains.</p>
-							<h4 className="ttsubtitle ttsubtitle__top">Unblocking Toilets</h4>
+							<h4 className="ttsubtitle ttsubtitle__top">Emergency Water Extraction</h4>
+							<p>No one wants standing water in their property! When water damage suddenly occurs, it's no surprise that most people want immediate water extraction as soon as possible! Our 24/7 service is ready to handle your water emergency. If you notice water pooling in your property, wet carpets, or ceiling water damage, you may need immediate emergency water extraction and drying services.</p>
+							<h4 className="ttsubtitle ttsubtitle__top">Sewage Backup Cleanup</h4>
+							<p>With over 25 years of knowledge we understand what it takes to safely cleanup sewage backups and we're here to help. From major sewage emergencies affecting your whole property to minor backup issues, we have the equipment and expertise to clean and sanitize your property in a fast and efficient manner, limiting the damage and health risks. Whether you're a residential home or a large commercial facility, we have the expertise and equipment needed for safe sewage cleanup.</p>
+							<h4 className="ttsubtitle ttsubtitle__top">Burst Pipe Water Damage</h4>
 							<p>
-								If your toilet is blocked but the remainder of your drains seem to be operating correctly you may have an obstruction in your drain. This will cause toilet paper to build up behind the obstruction, triggering the toilet to block.
+								If a pipe has burst and water is flooding your property, immediate action is required. Burst pipes can cause extensive water damage in a very short time, affecting floors, walls, ceilings, and personal belongings.
 							</p>
 							<p className="indent__top">
-								We have the equipment required to locate the obstruction, we have small CCTV cameras and locators available that will identify the cause, helping us determine the best cause of action, which will save time and money. Often a simple plunge of your toilet is enough to clear the obstruction but for the more stubborn blockages we may need to remove your toilet or pressure jet your drain.
+								We have the equipment required to quickly extract water and begin the drying process. We have powerful extraction equipment and industrial dehumidifiers that will remove water and moisture in a fast and efficient manner, which will save time and minimize damage. Our rapid response team is available 24/7 to handle burst pipe emergencies.
 							</p>
-							<h4 className="ttsubtitle ttsubtitle__top">Leaking Tap Repairs</h4>
+							<h4 className="ttsubtitle ttsubtitle__top">Storm and Flood Damage</h4>
 							<p>
-								If you&apos;re finding it difficult to turn your taps off and need to fix or replace some tapware in your home or business, then call us. We are experienced in all types of tapware maintenance and repairs including standard jumper valve washers, ceramic discs, mixer taps, quarter and half turn taps, timed flow taps and sensor taps. Regardless of the type of tap or the condition of the tap, we can help.
+								If you're dealing with storm or flood damage to your home or business, call us immediately. We are experienced in all types of flood restoration including basement flooding, storm water intrusion, and natural disaster recovery. Regardless of the extent of the flooding or the condition of the property, we can help.
 							</p>
-							<h4 className="ttsubtitle ttsubtitle__top">Burst and Leaking pipes</h4>
+							<h4 className="ttsubtitle ttsubtitle__top">Ceiling and Wall Water Damage</h4>
 							<p>
-							Whether you have dripping taps, leaking toilet, leaking pipes, burst pipes, blocked toilets, dripping shower, dripping kitchen sink or leaking hot water pipe, we provide a reliable complete maintenance service for all your burst and leaking pipe needs.
+							Whether you have ceiling leaks, wall water damage, or moisture intrusion from any source, we provide a reliable complete restoration service for all your water damage needs. Our specialists can assess, extract, dry, and restore your property to pre-damage condition.
 							</p>
 							<PromoLayout
-								dataText="Request a bid for your next residential plumbing project from our professional, experienced plumbing company today!"
+								dataText="Request a bid for your next emergency water damage restoration from our professional, experienced restoration company today!"
 								dataScrImg="../images/services/promo01-img01.png"
 								dataScrImg2="../images/services/promo01-img01.webp"
 							/>
@@ -87,7 +87,7 @@ export default function ServicesEmergency() {
 								</div>
 							</div>
 							<PromoAside
-								dataTitle="Book A Plumber Now!"
+								dataTitle="Book Emergency Service Now!"
 								dataText="Get a Free, No-Obligation Quote Today"
 								dataTelefon="123-456-789"
 							 />

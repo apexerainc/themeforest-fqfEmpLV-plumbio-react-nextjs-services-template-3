@@ -3,43 +3,43 @@ import styles from "./TabsPrice.module.css"
 const tableData = [
 	{
 		id: 1,
-		title: 'Plumbing, Drainlaying',
-		value: '$125 per hour*',
+		title: 'Water Extraction Services',
+		value: '$150 per hour*',
 	},
 	{
 		id: 2,
-		title: 'Gasfitting, Leak Detection',
-		value: '$149 per hour*',
+		title: 'Structural Drying, Dehumidification',
+		value: '$175 per hour*',
 	},
 	{
 		id: 3,
-		title: 'Apprentice Work',
-		value: '$55 per hour*',
+		title: 'Mold Inspection',
+		value: '$75 per hour*',
 	},
 	{
 		id: 4,
-		title: 'Drain Unblocking',
-		value: '$265 per hour*',
+		title: 'Emergency Water Removal',
+		value: '$300 per hour*',
 	},
 	{
 		id: 5,
-		title: 'Additional Time Plumbing',
-		value: '$24.50 per hour*',
+		title: 'Content Restoration',
+		value: '$35 per hour*',
 	},
 	{
 		id: 6,
-		title: 'Additional Time Leak Detection',
-		value: '$28.50 per hour*',
+		title: 'Moisture Detection & Testing',
+		value: '$40 per hour*',
 	},
 	{
 		id: 7,
-		title: 'Additional Time Apprentice Work',
-		value: '$13.75 per hour*',
+		title: 'Additional Specialist Time',
+		value: '$20 per hour*',
 	},
 	{
 		id: 8,
-		title: 'Work at Height',
-		value: '$170 per hour*',
+		title: 'High-Level Water Damage',
+		value: '$200 per hour*',
 	},
   ];
 const TabsPrice__item1 = () => {	

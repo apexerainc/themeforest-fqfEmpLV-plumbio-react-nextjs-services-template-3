@@ -30,7 +30,7 @@ export default function ServicesResidential() {
 								<div className="lg:basis-2/3 md:basis-7/12 no-resize-text">
 									<SectionTitle
 										dataSubtitle="residential services"
-										dataTitle="Need a Plumber for Your Residential Property?"
+										dataTitle="Need Water Damage Restoration for Your Residential Property?"
 										dataMaxWidth="630px"
 									/>
 									<div className="leading-none">
@@ -44,7 +44,7 @@ export default function ServicesResidential() {
 										/>
 									</div>
 									<p className={`${styles.indent__top2}`}>
-										Are you planning to remodel your home or upgrade your plumbing system? We handle all types of residential plumbing services, including repairs and remodeling. Regardless of whether you need help with the entire project or just certain aspects, our team of experienced plumbers can help. Our top priority is providing you with quality plumbing work in a stress-free environment, so you don&apos;t have to worry about mess or disruption in your home. You can trust us for all of these residential plumbing needs:
+										Are you dealing with water damage in your home? We handle all types of residential water damage restoration services, including extraction, drying, and complete restoration. Regardless of whether you need help with the entire project or just certain aspects, our team of experienced restoration specialists can help. Our top priority is providing you with quality restoration work in a stress-free environment, so you don&apos;t have to worry about further damage to your home. You can trust us for all of these residential restoration needs:
 									</p>
 									<div className="sm:flex sm:gap-[30px] mt-[20px]">
 										<div className="sm:basis-1/2">
@@ -68,20 +68,20 @@ export default function ServicesResidential() {
 											</ul>
 										</div>
 									</div>
-									<h4 className="ttsubtitle ttsubtitle__top">Our Residential Plumbing Services include:</h4>
+									<h4 className="ttsubtitle ttsubtitle__top">Our Residential Water Damage Services include:</h4>
 									<ListWithTitle
 										dataLayout={dataServicesInclude}
 										dataAddClass="grid md-max:gap-[16px] md:gap-[16px]"
 									/>
-									<h5 className="ttsubtitle ttsubtitle__top">Plumbing for Your Residential Remodeling Project</h5>
+									<h5 className="ttsubtitle ttsubtitle__top">Water Damage for Your Residential Property</h5>
 									<p>
-										When you decide to remodel your home or invest in an addition, there are many aspects of the project that should be handled by a professional. While there may be some steps of the job you could attempt on your own, you are better off leaving it in the hands of experienced service professionals who know how to handle installations according to code.
+										When water damage occurs in your home due to flooding, burst pipes, or other issues, there are many aspects of the restoration that should be handled by a professional. While there may be some cleanup steps you could attempt on your own, you are better off leaving it in the hands of experienced restoration specialists who know how to handle water extraction and drying according to industry standards.
 									</p>
 									<p className="indent__top">
-										When you trust our family owned and operated company for the plumbing needs of your remodel, you can count on us to go the extra mile to ensure you are happy with the finished product. We aren&apos;t satisfied unless you are!
+										When you trust our family owned and operated company for the restoration needs of your property, you can count on us to go the extra mile to ensure you are happy with the finished product. We aren&apos;t satisfied unless you are!
 									</p>
 									<PromoLayout
-										dataText="Request a bid for your next residential plumbing project from our professional, experienced plumbing company today!"
+										dataText="Request a bid for your next residential water damage restoration project from our professional, experienced restoration company today!"
 										dataScrImg="../images/services/promo01-img01.png"
 										dataScrImg2="../images/services/promo01-img01.webp"
 									/>
@@ -100,7 +100,7 @@ export default function ServicesResidential() {
 										<FormAside />
 									</div>
 									<PromoAside
-										dataTitle="Book A Plumber Now!"
+										dataTitle="Book Restoration Service Now!"
 										dataText="Get a Free, No-Obligation Quote Today"
 										dataTelefon="123-456-789"
 									/>

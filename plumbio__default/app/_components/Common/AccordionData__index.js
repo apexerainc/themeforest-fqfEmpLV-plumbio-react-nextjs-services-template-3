@@ -1,18 +1,18 @@
 export const dataAccordion = [
-	{
-		id: 1,
-		title: 'How do you plunge a drain?',
-		content: 'One of the biggest ways a seemingly trivial toilet can contribute to the overall sustainable ecosystem of a building is by helping it save water.',
-		open: true
-	},
-	{
-		id: 2,
-		title: 'Are all new toilets water saving toilet suites?',
-		content: 'One of the biggest ways a seemingly trivial toilet can contribute to the overall sustainable ecosystem of a building is by helping it save water.',
+{
+id: 1,
+title: 'What types of water damage do you handle?',
+content: 'We handle all types of water damage including burst pipes, flooding, storm damage, sewage backups, and appliance leaks. Our team is equipped to restore residential and commercial properties.',
+open: true
+},
+{
+id: 2,
+title: 'Is water damage restoration covered by insurance?',
+content: 'Most homeowner and commercial insurance policies cover water damage restoration. We work with all major insurance companies and can help with the claims process.',
    },
    {
-		id: 3,
-		title: 'What do you do when servicing a tap?',
-		content: 'We charge a cost-efficient fee for coming out and quote each job in writing before the work begins. All of our work is backed by a 100% satisfaction guarantee.',
-	},
+id: 3,
+title: 'What equipment do you use for water extraction?',
+content: 'We use professional-grade extractors, industrial dehumidifiers, air movers, and moisture detection equipment to ensure complete water removal and proper drying.',
+},
 ];
