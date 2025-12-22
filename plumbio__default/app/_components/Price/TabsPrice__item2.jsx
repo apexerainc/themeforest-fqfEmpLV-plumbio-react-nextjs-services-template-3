@@ -3,43 +3,43 @@ import styles from "./TabsPrice.module.css"
 const tableData = [
 	{
 		id: 1,
-		title: 'Fix a Leak',
-		value: '$150-$700*',
+		title: 'Water Damage Assessment',
+		value: '$200-$500*',
 	},
 	{
 		id: 2,
-		title: 'Faucet / Shower Installation',
-		value: '$150-$350*',
+		title: 'Emergency Water Extraction',
+		value: '$500-$1,500*',
 	},
 	{
 		id: 3,
-		title: 'Water Heater Installation',
-		value: '$750-$1,400*',
+		title: 'Structural Drying Package',
+		value: '$1,000-$3,000*',
 	},
 	{
 		id: 4,
-		title: 'Water Heater Repair',
-		value: '$200-$900*',
+		title: 'Mold Remediation',
+		value: '$500-$2,500*',
 	},
 	{
 		id: 5,
-		title: 'Unclogging a Drain',
-		value: '$125-$300*',
+		title: 'Basement Flood Cleanup',
+		value: '$1,500-$4,000*',
 	},
 	{
 		id: 6,
-		title: 'Water Main Repair',
-		value: '$300-$1,250*',
+		title: 'Sewage Backup Cleanup',
+		value: '$1,000-$3,500*',
 	},
 	{
 		id: 7,
-		title: 'Sewer Line Cleaning',
-		value: '$175-$450*',
+		title: 'Complete Restoration',
+		value: '$3,000-$10,000*',
 	},
 	{
 		id: 8,
-		title: 'Fix a Toilet',
-		value: '$150-$300*',
+		title: 'Content Recovery',
+		value: '$500-$2,000*',
 	},
   ];
 const TabsPrice__item2 = () => {	

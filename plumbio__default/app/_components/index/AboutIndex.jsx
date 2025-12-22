@@ -47,8 +47,8 @@ const AboutIndex = () => {
 							dataMaxWidth="468px"
 						/>
 						<p>
-						Our team proudly offers an on-time guarantee and a 100% customer satisfaction guarantee. It&apos;s why we make sure that our licensed plumbers are highly trained and fully equipped to meet your home&apos;s diverse
-plumbing service needs.
+						Our team proudly offers an on-time guarantee and a 100% customer satisfaction guarantee. It&apos;s why we make sure that our licensed restoration specialists are highly trained and fully equipped to meet your home&apos;s diverse
+water damage restoration needs.
 						</p>
 						<ul className='list__type1 lg:mt-[33px] lg-max:mt-[19px]'>
 							<li>First Class Quality Service at Affordable Prices</li>

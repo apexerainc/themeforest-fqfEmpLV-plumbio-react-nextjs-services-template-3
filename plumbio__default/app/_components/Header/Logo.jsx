@@ -27,7 +27,7 @@ const Logo = () => {
 						</svg>
 					</div>
 					<div className={`${styles.logo__text} logo__text overflow-hidden relative`}>
-						Pilot Plumbing & Drain
+						Water Damage Repairs and Restoration Pros
 						<div className={`${styles.wave_container} wave_container absolute overflow-hidden`}>
 							<svg viewBox="0 0 1140 125" fill="none" >
 								<path d="M 0 59.9547 C 307.185 122.808 534.699 46.5899 847.24 39.6827 C 1159.78 32.7756 1270.98 45.0236 1440 59.9547 V 351.955 H 0 V 59.9547 Z">

@@ -18,7 +18,7 @@ export default function Home() {
 			<AboutIndex />
 			<PromoFullWidth
 				dataIcon="icon-154518"
-				dataTitle={"Efficient Residential & Commercial \n Plumbing Services!"}
+				dataTitle={"Efficient Residential & Commercial \n Water Damage Restoration Services!"}
 				dataText="We make residences and businesses comfortable again"
 				dataBgSrc="/images/bg-01.jpg"
 				dataMaxWidth="745"
@@ -29,8 +29,8 @@ export default function Home() {
 			<HowWeWork />
 			<PromoFullWidth
 				dataIcon="icon-3410263"
-				dataTitle={"Emergency Plumbing Service \n 24 Hours 7 Days a Week"}
-				dataText="Quality Plumbing Services from a Team of Professionals"
+				dataTitle={"Emergency Water Damage Service \n 24 Hours 7 Days a Week"}
+				dataText="Quality Restoration Services from a Team of Professionals"
 				dataBgSrc="/images/bg-02.jpg"
 				dataMaxWidth="745"
 				dataAddClass="fullwidthPromo__inner_box section__indent-top"

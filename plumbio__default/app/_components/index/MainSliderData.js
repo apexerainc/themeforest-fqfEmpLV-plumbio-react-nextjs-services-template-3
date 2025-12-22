@@ -13,8 +13,8 @@ export const MainSliderData = [
 		srcimg_lg_webp: '/images/main-slider/slide01__lg.webp',
 		srcimg_md_png: '/images/main-slider/slide01__md.png',
 		srcimg_md_webp: '/images/main-slider/slide01__md.webp',
-		title: `Need Help with a Plumbing Emergency?`,
-		text: `Whether you need new plumbing equipment installed or existing plumbing repaired, we're here to help.`,
+		title: `Need Help with a Water Damage Emergency?`,
+		text: `Whether you need water extraction, structural drying, or complete restoration, we're here to help.`,
 	},
 	{
 		id: 2,
@@ -30,6 +30,6 @@ export const MainSliderData = [
 		srcimg_md_png: '/images/main-slider/slide02__md.png',
 		srcimg_md_webp: '/images/main-slider/slide02__md.webp',
 		title: `Exceptional, Punctual &  Professional`,
-		text: `You deserve to have a handy team of plumbers who can install or repair any plumbing system you need.`,
+		text: `You deserve to have a reliable team of restoration specialists who can handle any water damage emergency you need.`,
 	},
 ];

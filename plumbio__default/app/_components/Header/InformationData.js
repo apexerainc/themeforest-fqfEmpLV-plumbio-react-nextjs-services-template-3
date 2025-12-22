@@ -4,14 +4,14 @@
 export const InformationData = [
 	{
 		id: 1,
-		text: '12323 NE 99th St, Suite 123, Vancouver, WA 98682',
+		text: '301 S Main St, Doylestown, PA 18901',
 		addclass: 'visible-xl',
 	},
 	{
 		id: 2,
 		title:'E-mail us:',
-		text:'service@pilotplumbingdrain.com',
-		link:'mailto:service@pilotplumbingdrain.com',
+		text:'service@waterdamageprosdoylestown.com',
+		link:'mailto:service@waterdamageprosdoylestown.com',
 		addclass: 'visible-xl',
 	},
 	{

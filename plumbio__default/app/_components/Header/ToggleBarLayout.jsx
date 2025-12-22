@@ -16,13 +16,13 @@ const infoBox = [
 		id: 1,
 		icon: 'icon-786204',
 		title: 'Head Office:',
-		content: '12323 NE 99th St, Suite 123, Vancouver, WA 98682'
+		content: '301 S Main St, Doylestown, PA 18901'
 	},
 	{
 		id: 2,
 		icon: 'icon-126509',
 		title: 'Phone Numbers:',
-		address: '(360) 218-2885'
+		address: '609-931-5050'
 	},
 	{
 		id: 3,

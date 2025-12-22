@@ -18,7 +18,7 @@ export default function Services() {
 						dataSubtitle="our services"
 						dataTitle={"Services Can You Depend on  When You Call Us"}
 						dataTextUnder="Services"
-						dataText="We know that looking for plumbing services can be somewhat of a minefield, especially if you&apos;ve sprung a leak or had a breakdown"
+						dataText="We know that dealing with water damage can be overwhelming, especially if you've experienced flooding or water intrusion"
 						dataAddClass="text-center"
 						dataMaxWidth="600px"
 					/>

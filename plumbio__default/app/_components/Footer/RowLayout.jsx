@@ -10,11 +10,11 @@ const LayoutHolder = () => (
 					width={146}
 					height={102}
 					quality={0}
-					alt='Pilot Plumbing and Drain'
+					alt='Water Damage Repairs and Restoration Pros - Doylestown'
 				/>
 			</a>
 			<p>
-				Family-owned and operated plumbing services serving Vancouver, WA to Portland, OR. We provide courteous, professional residential and commercial plumbing with 24-hour emergency service.
+				Family-owned and operated water damage restoration services serving Doylestown and Bucks County, PA. We provide professional residential and commercial restoration with 24-hour emergency service for water damage, fire damage, and mold remediation.
 			</p>
 			<SocialsFooter />
 		</div>
