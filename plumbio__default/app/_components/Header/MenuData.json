@@ -50,12 +50,48 @@
             {
                 "title": "Doylestown, PA",
                 "path": "/service-areas/doylestown"
+            },
+            {
+                "title": "New Britain, PA",
+                "path": "/service-areas/new-britain"
+            },
+            {
+                "title": "Buckingham, PA",
+                "path": "/service-areas/buckingham"
+            },
+            {
+                "title": "Plumstead, PA",
+                "path": "/service-areas/plumstead"
+            },
+            {
+                "title": "Chalfont, PA",
+                "path": "/service-areas/chalfont"
+            },
+            {
+                "title": "Warrington, PA",
+                "path": "/service-areas/warrington"
+            },
+            {
+                "title": "Dublin, PA",
+                "path": "/service-areas/dublin"
+            },
+            {
+                "title": "Furlong, PA",
+                "path": "/service-areas/furlong"
+            },
+            {
+                "title": "Pipersville, PA",
+                "path": "/service-areas/pipersville"
+            },
+            {
+                "title": "Warminster, PA",
+                "path": "/service-areas/warminster"
+            },
+            {
+                "title": "Jamison, PA",
+                "path": "/service-areas/jamison"
             }
         ]
-    },
-{
-        "title": "Price",
-        "path": "/price"
     },
 {
         "title": "FAQ",
@@ -64,10 +100,6 @@
 {
         "title": "Blog",
         "path": "/blog"
-    },
-{
-        "title": "Shop",
-        "path": "/shop"
     },
 {
         "title": "Contact Us",
