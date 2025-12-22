@@ -1,0 +1,22 @@
+# Copilot Instructions
+
+- Project runs Next.js 14 (app router) from [plumbio__default/app](../plumbio__default/app); pages mostly compose presentational blocks from [plumbio__default/app/_components](../plumbio__default/app/_components) and rely on static data modules.
+- Global layout lives in [plumbio__default/app/layout.js](../plumbio__default/app/layout.js); it wires Google/ local icon fonts, renders the persistent header, wraps children with the cart context, lazy-loads the footer/scroll button, and injects the legacy script `/js/global-main.js` from `public`.
+- Cart state is centralized in the client context [plumbio__default/app/_context/index.jsx](../plumbio__default/app/_context/index.jsx); items persist to `localStorage` and expect `id`, `title`, `price`, `count`, and `srcimg_for_stripe` fields. Reuse the context helpers (`handleAddToCart`, `changeQuantityItem`, `removeFromCart`) instead of duplicating cart logic.
+- Commerce data is defined in [plumbio__default/app/shop/data/product_data.js](../plumbio__default/app/shop/data/product_data.js); keep `id` values unique and ensure `srcimg_for_stripe` stays HTTPS-accessible for Stripe receipts.
+- Blog/posts content is static in [plumbio__default/app/blog/data/blog_data.js](../plumbio__default/app/blog/data/blog_data.js); pages under `app/blog` pull from this file for lists and detail routes.
+- General site constants (e.g., social links) live in [plumbio__default/app/_dataGeneralSite](../plumbio__default/app/_dataGeneralSite); update these for site-wide contact info before hard-coding.
+- API routes:
+  - Checkout: [plumbio__default/app/api/checkout/route.js](../plumbio__default/app/api/checkout/route.js) builds Stripe Checkout sessions from the posted cart array (`title`, `srcimg_for_stripe`, `price`, `count`). Requires `STRIPE_API_KEY`; success URL is hardcoded to `http://localhost:3000/success`—adjust for production.
+  - Email: Resend-backed handlers under [plumbio__default/app/api/emailSend](../plumbio__default/app/api/emailSend) send React-rendered templates from [plumbio__default/app/_components/Email](../plumbio__default/app/_components/Email). Set `RESEND_API_KEY` and replace the placeholder recipient `insertYourEmail`; update the `from` identity as needed.
+- Styling combines Tailwind (see custom breakpoints/fonts in [plumbio__default/tailwind.config.js](../plumbio__default/tailwind.config.js)) with extensive theme CSS in [plumbio__default/app/globals.css](../plumbio__default/app/globals.css). Prefer existing utility classes and variables (`--base-color`, etc.) before adding new tokens.
+- Next.js config is minimal (AVIF/WEBP formats only) in [plumbio__default/next.config.js](../plumbio__default/next.config.js); add domains here if you introduce remote images.
+- Standard npm scripts live in [plumbio__default/package.json](../plumbio__default/package.json): `npm run dev` for local, `npm run build` for production, `npm run start` to serve the build, `npm run lint` for ESLint.
+- Images, fonts, and vendor JS/CSS assets are under [plumbio__default/public](../plumbio__default/public); reuse these paths when supplying `img`/`video` URLs in data files.
+- The `documentation/` folder holds the vendor HTML docs for the theme; check there for design intent before large visual changes.
+- When adding client components that touch `window`/`localStorage`, mark them with `"use client"` to match the existing pattern in context-aware files.
+- Keep UX consistent: pages set metadata and theme color in the layout; headings/buttons often rely on shared class names defined in `globals.css` (e.g., `.btn`, `.ttsubtitle`).
+- Avoid introducing new state containers; hook into the existing context or lift state into pages that already orchestrate child components.
+- Stripe/Resend secrets must be provided via `.env.local`; do not commit credentials. Replace placeholder email addresses before shipping.
+- If you add new forms, mirror the current pattern: create a template component under `_components/Email`, then wire an API route under `app/api/emailSend/<name>/route.jsx` that calls `resend.emails.send` with defensive defaults.
+- For checkout or product changes, align the UI props with the product schema (`price`, `price__old`, `label`, `field_option`) used across shop pages to avoid runtime undefined checks.
