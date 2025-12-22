@@ -73,6 +73,21 @@ export default function ServicesResidential() {
 										dataLayout={dataServicesInclude}
 										dataAddClass="grid md-max:gap-[16px] md:gap-[16px]"
 									/>
+									<h4 className="ttsubtitle ttsubtitle__top">Understanding Residential Water Damage</h4>
+									<p>
+										Water damage in residential properties can result from numerous sources - burst pipes, appliance leaks, roof damage, basement flooding, sewage backups, and natural disasters. Regardless of the cause, immediate professional response is critical to prevent secondary damage like mold growth, structural deterioration, and permanent damage to personal belongings.
+									</p>
+									<p className="indent__top">
+										The longer water sits, the more damage it causes. Within 24-48 hours, mold can begin growing. Wood can start warping and swelling. Drywall begins to break down. Metal surfaces can rust. These are just some of the reasons why rapid water extraction and professional drying are essential components of water damage restoration.
+									</p>
+									<h4 className="ttsubtitle ttsubtitle__top">Our Comprehensive Restoration Process</h4>
+									<p>
+										Our residential water damage restoration process follows industry standards set by the IICRC (Institute of Inspection, Cleaning and Restoration Certification). First, we conduct a thorough inspection and damage assessment using moisture meters and thermal imaging to identify all affected areas. Then we extract standing water using powerful truck-mounted and portable extraction equipment. Next, we implement strategic drying techniques with commercial-grade dehumidifiers and air movers. Throughout the process, we monitor moisture levels daily to ensure complete drying. Finally, we clean and sanitize all affected areas and restore your home to pre-damage condition.
+									</p>
+									<h4 className="ttsubtitle ttsubtitle__top">Why Choose Professional Restoration?</h4>
+									<p>
+										While some homeowners may consider tackling water damage cleanup themselves, professional restoration offers significant advantages. We have specialized equipment that removes water and dries structures far more effectively than consumer-grade equipment. Our technicians are trained to identify hidden moisture that can lead to mold growth and structural problems. We can work directly with your insurance company, providing proper documentation and ensuring your claim is handled correctly. Most importantly, professional restoration minimizes the risk of future problems by ensuring complete moisture removal.
+									</p>
 									<h5 className="ttsubtitle ttsubtitle__top">Water Damage for Your Residential Property</h5>
 									<p>
 										When water damage occurs in your home due to flooding, burst pipes, or other issues, there are many aspects of the restoration that should be handled by a professional. While there may be some cleanup steps you could attempt on your own, you are better off leaving it in the hands of experienced restoration specialists who know how to handle water extraction and drying according to industry standards.
