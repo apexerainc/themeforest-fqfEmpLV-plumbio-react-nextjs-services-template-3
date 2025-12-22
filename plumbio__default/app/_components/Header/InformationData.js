@@ -4,7 +4,7 @@
 export const InformationData = [
 	{
 		id: 1,
-		text: 'Serving Doylestown and surrounding areas',
+		text: '301 S Main St, Doylestown, PA 18901',
 		addclass: 'visible-xl',
 	},
 	{

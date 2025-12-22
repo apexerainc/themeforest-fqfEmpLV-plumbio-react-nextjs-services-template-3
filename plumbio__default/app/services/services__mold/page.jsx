@@ -111,7 +111,7 @@ export default function ServicesMold() {
 										Mold remediation requires more than just cleaning visible growth. Our comprehensive approach addresses the root cause of mold, removes all contaminated materials, treats affected surfaces, and implements prevention strategies. We use state-of-the-art equipment including HEPA vacuums, air scrubbers, and moisture detection tools.
 									</p>
 									<p className="indent__top">
-										When you choose Water Damage Repair and Restoration Pros - Doylestown for mold remediation, you&apos;re choosing a team committed to your health and safety. We provide detailed documentation for insurance purposes and ensure your property is safe before we complete the job.
+										When you choose Water Damage Repairs and Restoration Pros - Doylestown for mold remediation, you&apos;re choosing a team committed to your health and safety. We provide detailed documentation for insurance purposes and ensure your property is safe before we complete the job.
 									</p>
 									<PromoLayout
 										dataText="Don't let mold compromise your health or property. Contact us today for professional mold inspection and remediation services."
@@ -139,7 +139,7 @@ export default function ServicesMold() {
 									<PromoAside
 										dataTitle="Book Mold Remediation Now!"
 										dataText="Get a Free, No-Obligation Quote Today"
-										dataTelefon="123-456-789"
+										dataTelefon="609-931-5050"
 									/>
 									<BoxListAside
 										dataTitle={"6 Different Reasons \n You Should Hire Us"}

@@ -108,7 +108,7 @@ export default function ServicesReconstruction() {
 									/>
 									<h5 className="ttsubtitle ttsubtitle__top">Seamless Restoration to Reconstruction</h5>
 									<p>
-										One of the major advantages of working with Water Damage Repair and Restoration Pros - Doylestown is our ability to handle both restoration and reconstruction. This eliminates coordination issues between multiple contractors and ensures a smooth transition from emergency response to final completion.
+										One of the major advantages of working with Water Damage Repairs and Restoration Pros - Doylestown is our ability to handle both restoration and reconstruction. This eliminates coordination issues between multiple contractors and ensures a smooth transition from emergency response to final completion.
 									</p>
 									<p className="indent__top">
 										Our reconstruction team includes licensed contractors, skilled carpenters, electricians, and plumbers who work together to deliver exceptional results. We maintain open communication throughout the project and ensure you&apos;re satisfied with every detail before we consider the job complete.
@@ -139,7 +139,7 @@ export default function ServicesReconstruction() {
 									<PromoAside
 										dataTitle="Book Reconstruction Services!"
 										dataText="Get a Free, No-Obligation Quote Today"
-										dataTelefon="123-456-789"
+										dataTelefon="609-931-5050"
 									/>
 									<BoxListAside
 										dataTitle={"6 Different Reasons \n You Should Hire Us"}

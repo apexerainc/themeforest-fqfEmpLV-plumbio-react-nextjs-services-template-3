@@ -139,7 +139,7 @@ export default function DoylestownServiceArea() {
 								</ul>
 
 								<p className="indent__top">
-									Don&apos;t let water damage compromise your Doylestown property. Contact Water Damage Repair and Restoration Pros - Doylestown today for immediate emergency response and expert restoration services. Our team is standing by 24/7 to help you recover from any water damage emergency.
+									Don&apos;t let water damage compromise your Doylestown property. Contact Water Damage Repairs and Restoration Pros - Doylestown today for immediate emergency response and expert restoration services. Our team is standing by 24/7 to help you recover from any water damage emergency.
 								</p>
 							</div>
 
@@ -155,7 +155,7 @@ export default function DoylestownServiceArea() {
 								<PromoAside
 									dataTitle="24/7 Emergency Response!"
 									dataText="Call Now for Immediate Service"
-									dataTelefon="123-456-789"
+									dataTelefon="609-931-5050"
 								/>
 								<BoxListAside
 									dataTitle={"6 Different Reasons \n You Should Hire Us"}

@@ -42,7 +42,7 @@ const fontIcons = localFont({
 	adjustFontFallback: false,
 });
 export const metadata = {
-  title: 'Water Damage Repair and Restoration Pros - Doylestown',
+  title: 'Water Damage Repairs and Restoration Pros - Doylestown',
   description: 'Professional water damage restoration services in Doylestown. 24-hour emergency service for water damage, fire damage, mold remediation, and reconstruction.'
 };
 export const viewport = {

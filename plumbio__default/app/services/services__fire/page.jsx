@@ -111,7 +111,7 @@ export default function ServicesFire() {
 										Fire damage restoration requires specialized knowledge and equipment. From the moment we arrive, our team works systematically to stabilize your property, remove hazardous materials, and begin the cleaning process. We understand the emotional toll of fire damage and work with compassion while delivering professional results.
 									</p>
 									<p className="indent__top">
-										When you trust Water Damage Repair and Restoration Pros - Doylestown for fire restoration, you can count on us to handle every detail with care and expertise. We work closely with insurance companies and keep you informed throughout the entire process.
+										When you trust Water Damage Repairs and Restoration Pros - Doylestown for fire restoration, you can count on us to handle every detail with care and expertise. We work closely with insurance companies and keep you informed throughout the entire process.
 									</p>
 									<PromoLayout
 										dataText="Contact us today for immediate fire damage restoration services. Our team is ready 24/7 to help you recover from fire damage."
@@ -139,7 +139,7 @@ export default function ServicesFire() {
 									<PromoAside
 										dataTitle="Book Restoration Service Now!"
 										dataText="Get a Free, No-Obligation Quote Today"
-										dataTelefon="123-456-789"
+										dataTelefon="609-931-5050"
 									/>
 									<BoxListAside
 										dataTitle={"6 Different Reasons \n You Should Hire Us"}

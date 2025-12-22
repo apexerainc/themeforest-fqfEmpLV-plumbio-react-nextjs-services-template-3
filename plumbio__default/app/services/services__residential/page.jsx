@@ -102,7 +102,7 @@ export default function ServicesResidential() {
 									<PromoAside
 										dataTitle="Book Restoration Service Now!"
 										dataText="Get a Free, No-Obligation Quote Today"
-										dataTelefon="123-456-789"
+										dataTelefon="609-931-5050"
 									/>
 									<BoxListAside
 										dataTitle={"6 Different Reasons \n You Should Hire Us"}
