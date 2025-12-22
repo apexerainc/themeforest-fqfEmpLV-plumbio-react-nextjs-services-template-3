@@ -2,7 +2,7 @@ export const dataReviews = [
 {
 "id": 1,
 "title": "Quick Water Extraction",
-"text": "Service was great! The restoration team was extremely helpful and courteous. They extracted the water quickly and was very respectful of my time constraints. I appreciate the help!",
+"text": "Service was great! The restoration team was extremely helpful and courteous. They extracted the water quickly and were very respectful of my time constraints. I appreciate the help!",
 "signature__title":"Donna Behrens",
 "signature__text":"Homeowner",
 "stars": 5,
