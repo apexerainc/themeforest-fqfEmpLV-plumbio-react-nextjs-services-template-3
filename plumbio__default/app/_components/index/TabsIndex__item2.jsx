@@ -40,7 +40,7 @@ const TabsIndex__item2 = () => {
 					dataMaxWidth="422px"
 				/>
 				<p>
-					Our goal is to provide our customers with highly professional plumbing services. We pride ourselves on our reliable and friendly service that customers can trust. Our expert team are on call 24/7 for any plumbing emergency.
+					Our goal is to provide our customers with highly professional water damage restoration services. We pride ourselves on our reliable and friendly service that customers can trust. Our expert team are on call 24/7 for any water damage emergency.
 				</p>
 				<ul className="list__type1 lg-max:mt-[19px] lg:mt-[33px]">
 					<li>You approve the price before we start the job</li>

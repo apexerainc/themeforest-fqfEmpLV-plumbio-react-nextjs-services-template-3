@@ -44,27 +44,27 @@ export default function ServicesResidential() {
 										/>
 									</div>
 									<p className={`${styles.indent__top2}`}>
-										Are you dealing with water damage in your home? We handle all types of residential water damage restoration services, including extraction, drying, and complete restoration. Regardless of whether you need help with the entire project or just certain aspects, our team of experienced restoration specialists can help. Our top priority is providing you with quality restoration work in a stress-free environment, so you don&apos;t have to worry about further damage to your home. You can trust us for all of these residential restoration needs:
+										Are you dealing with water damage in your home? We handle all types of residential water damage restoration services, including extraction, drying, and complete restoration. Regardless of whether you need help with the entire project or just certain aspects, our team of experienced restoration specialists can help. Our top priority is providing you with quality restoration work in a stress-free environment, so you don&apos;t have to worry about further damage to your home. We provide comprehensive water damage restoration for all types of residential properties and situations:
 									</p>
 									<div className="sm:flex sm:gap-[30px] mt-[20px]">
 										<div className="sm:basis-1/2">
 											<ul className="list__type1">
-												<li><a href="#">Shopping Centres</a></li>
-												<li><a href="#">Secure Data Centres</a></li>
-												<li><a href="#">Business Parks</a></li>
-												<li><a href="#">Retirement Living</a></li>
-												<li><a href="#">Schools</a></li>
-												<li><a href="#">Commercial Real Estate Property </a></li>
+												<li><a href="#">Single Family Homes</a></li>
+												<li><a href="#">Townhouses & Condos</a></li>
+												<li><a href="#">Apartments</a></li>
+												<li><a href="#">Historic Homes</a></li>
+												<li><a href="#">Vacation Properties</a></li>
+												<li><a href="#">Rental Properties</a></li>
 											</ul>
 										</div>
 										<div className="sm:basis-1/2">
 											<ul className="list__type1">
-												<li><a href="#">Restaurants and Catering</a></li>
-												<li><a href="#">Manufacturing Business&apos;s</a></li>
-												<li><a href="#">Retail</a></li>
-												<li><a href="#">Aged Care</a></li>
-												<li><a href="#">Hospitals</a></li>
-												<li><a href="#">Prisons</a></li>
+												<li><a href="#">Basement Flooding</a></li>
+												<li><a href="#">Kitchen Water Damage</a></li>
+												<li><a href="#">Bathroom Flooding</a></li>
+												<li><a href="#">Attic Water Damage</a></li>
+												<li><a href="#">Crawl Space Water Issues</a></li>
+												<li><a href="#">Hardwood Floor Water Damage</a></li>
 											</ul>
 										</div>
 									</div>

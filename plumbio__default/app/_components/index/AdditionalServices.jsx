@@ -40,7 +40,7 @@ const AdditionalServices = () => {
 							</div>
 							<div className={`md:basis-1/2 lg:basis-1/2`}>
 								<p className={`${styles.holder__title_text} relative z-10`}>
-									We&apos;re committed to providing fast, affordable, reliable, worry free plumbing and heating services.
+									We&apos;re committed to providing fast, affordable, reliable, worry free water damage restoration and emergency services.
 								</p>
 							</div>
 						</div>

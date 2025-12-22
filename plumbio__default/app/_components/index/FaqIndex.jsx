@@ -17,7 +17,7 @@ const FaqIndex = () => {
 							dataAddClass="blocktitle__left"
 						/>
 						<p className='no-resize-text'>
-							Plumbing problems can be extremely frustrating, especially when it means you can&apos;t use your toilet, sink, shower, or all of the above! Have plumbing questions?
+							Water damage emergencies can be extremely stressful, especially when your home or business is affected! Have questions about our water damage restoration services?
 						</p>
 						<Link
 							href='/faq'
