@@ -16,21 +16,70 @@ const serviceAreas = [
 		name: 'New Britain',
 		zip: '18901',
 		description: 'Emergency water extraction and restoration services for New Britain and surrounding communities.',
-		link: '/service-areas/doylestown'
+		link: '/service-areas/new-britain'
 	},
 	{
 		id: 3,
 		name: 'Buckingham',
 		zip: '18912',
 		description: 'Complete water damage restoration and mold remediation for Buckingham Township residents.',
-		link: '/service-areas/doylestown'
+		link: '/service-areas/buckingham'
 	},
 	{
 		id: 4,
 		name: 'Plumstead',
 		zip: '18949',
 		description: 'Expert water damage services for Plumstead homes and businesses throughout Bucks County.',
-		link: '/service-areas/doylestown'
+		link: '/service-areas/plumstead'
+	},
+	{
+		id: 5,
+		name: 'Chalfont',
+		zip: '18914',
+		description: 'Professional water damage restoration and emergency services for Chalfont Borough properties.',
+		link: '/service-areas/chalfont'
+	},
+	{
+		id: 6,
+		name: 'Warrington',
+		zip: '18976',
+		description: 'Expert water damage restoration services for Warrington Township homes and businesses.',
+		link: '/service-areas/warrington'
+	},
+	{
+		id: 7,
+		name: 'Dublin',
+		zip: '18917',
+		description: 'Comprehensive water damage restoration and mold remediation for Dublin Borough residents.',
+		link: '/service-areas/dublin'
+	},
+	{
+		id: 8,
+		name: 'Furlong',
+		zip: '18925',
+		description: 'Water damage restoration and emergency services for Furlong and Doylestown Township.',
+		link: '/service-areas/furlong'
+	},
+	{
+		id: 9,
+		name: 'Pipersville',
+		zip: '18947',
+		description: 'Professional water damage services for Pipersville and Bedminster Township properties.',
+		link: '/service-areas/pipersville'
+	},
+	{
+		id: 10,
+		name: 'Warminster',
+		zip: '18974',
+		description: 'Expert water damage restoration and emergency services for Warminster Township.',
+		link: '/service-areas/warminster'
+	},
+	{
+		id: 11,
+		name: 'Jamison',
+		zip: '18929',
+		description: 'Complete water damage restoration services for Jamison and Warrington Township.',
+		link: '/service-areas/jamison'
 	},
 ];
 

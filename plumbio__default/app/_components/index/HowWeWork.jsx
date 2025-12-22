@@ -27,7 +27,7 @@ const WorkSpecifics = () => {
 					dataSubtitle="how we work"
 					dataTitle="Easier than You Can Think!"
 					dataTextUnder="Our Work"
-					dataText="Our goal is to provide our customers with professional plumbing services. We pride ourselves on our reliable and friendly service."
+					dataText="Our goal is to provide our customers with professional water damage restoration services. We pride ourselves on our reliable and friendly service."
 					dataAddClass="text-center"
 					dataMaxWidth="580px"
 				/>

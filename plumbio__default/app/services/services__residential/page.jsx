@@ -44,27 +44,27 @@ export default function ServicesResidential() {
 										/>
 									</div>
 									<p className={`${styles.indent__top2}`}>
-										Are you dealing with water damage in your home? We handle all types of residential water damage restoration services, including extraction, drying, and complete restoration. Regardless of whether you need help with the entire project or just certain aspects, our team of experienced restoration specialists can help. Our top priority is providing you with quality restoration work in a stress-free environment, so you don&apos;t have to worry about further damage to your home. You can trust us for all of these residential restoration needs:
+										Are you dealing with water damage in your home? We handle all types of residential water damage restoration services, including extraction, drying, and complete restoration. Regardless of whether you need help with the entire project or just certain aspects, our team of experienced restoration specialists can help. Our top priority is providing you with quality restoration work in a stress-free environment, so you don&apos;t have to worry about further damage to your home. We provide comprehensive water damage restoration for all types of residential properties and situations:
 									</p>
 									<div className="sm:flex sm:gap-[30px] mt-[20px]">
 										<div className="sm:basis-1/2">
 											<ul className="list__type1">
-												<li><a href="#">Shopping Centres</a></li>
-												<li><a href="#">Secure Data Centres</a></li>
-												<li><a href="#">Business Parks</a></li>
-												<li><a href="#">Retirement Living</a></li>
-												<li><a href="#">Schools</a></li>
-												<li><a href="#">Commercial Real Estate Property </a></li>
+												<li><a href="#">Single Family Homes</a></li>
+												<li><a href="#">Townhouses & Condos</a></li>
+												<li><a href="#">Apartments</a></li>
+												<li><a href="#">Historic Homes</a></li>
+												<li><a href="#">Vacation Properties</a></li>
+												<li><a href="#">Rental Properties</a></li>
 											</ul>
 										</div>
 										<div className="sm:basis-1/2">
 											<ul className="list__type1">
-												<li><a href="#">Restaurants and Catering</a></li>
-												<li><a href="#">Manufacturing Business&apos;s</a></li>
-												<li><a href="#">Retail</a></li>
-												<li><a href="#">Aged Care</a></li>
-												<li><a href="#">Hospitals</a></li>
-												<li><a href="#">Prisons</a></li>
+												<li><a href="#">Basement Flooding</a></li>
+												<li><a href="#">Kitchen Water Damage</a></li>
+												<li><a href="#">Bathroom Flooding</a></li>
+												<li><a href="#">Attic Water Damage</a></li>
+												<li><a href="#">Crawl Space Water Issues</a></li>
+												<li><a href="#">Hardwood Floor Water Damage</a></li>
 											</ul>
 										</div>
 									</div>
@@ -73,6 +73,21 @@ export default function ServicesResidential() {
 										dataLayout={dataServicesInclude}
 										dataAddClass="grid md-max:gap-[16px] md:gap-[16px]"
 									/>
+									<h4 className="ttsubtitle ttsubtitle__top">Understanding Residential Water Damage</h4>
+									<p>
+										Water damage in residential properties can result from numerous sources - burst pipes, appliance leaks, roof damage, basement flooding, sewage backups, and natural disasters. Regardless of the cause, immediate professional response is critical to prevent secondary damage like mold growth, structural deterioration, and permanent damage to personal belongings.
+									</p>
+									<p className="indent__top">
+										The longer water sits, the more damage it causes. Within 24-48 hours, mold can begin growing. Wood can start warping and swelling. Drywall begins to break down. Metal surfaces can rust. These are just some of the reasons why rapid water extraction and professional drying are essential components of water damage restoration.
+									</p>
+									<h4 className="ttsubtitle ttsubtitle__top">Our Comprehensive Restoration Process</h4>
+									<p>
+										Our residential water damage restoration process follows industry standards set by the IICRC (Institute of Inspection, Cleaning and Restoration Certification). First, we conduct a thorough inspection and damage assessment using moisture meters and thermal imaging to identify all affected areas. Then we extract standing water using powerful truck-mounted and portable extraction equipment. Next, we implement strategic drying techniques with commercial-grade dehumidifiers and air movers. Throughout the process, we monitor moisture levels daily to ensure complete drying. Finally, we clean and sanitize all affected areas and restore your home to pre-damage condition.
+									</p>
+									<h4 className="ttsubtitle ttsubtitle__top">Why Choose Professional Restoration?</h4>
+									<p>
+										While some homeowners may consider tackling water damage cleanup themselves, professional restoration offers significant advantages. We have specialized equipment that removes water and dries structures far more effectively than consumer-grade equipment. Our technicians are trained to identify hidden moisture that can lead to mold growth and structural problems. We can work directly with your insurance company, providing proper documentation and ensuring your claim is handled correctly. Most importantly, professional restoration minimizes the risk of future problems by ensuring complete moisture removal.
+									</p>
 									<h5 className="ttsubtitle ttsubtitle__top">Water Damage for Your Residential Property</h5>
 									<p>
 										When water damage occurs in your home due to flooding, burst pipes, or other issues, there are many aspects of the restoration that should be handled by a professional. While there may be some cleanup steps you could attempt on your own, you are better off leaving it in the hands of experienced restoration specialists who know how to handle water extraction and drying according to industry standards.

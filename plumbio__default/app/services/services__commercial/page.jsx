@@ -80,6 +80,22 @@ export default function ServicesCommercial() {
 										dataLayout={dataServicesInclude}
 										dataAddClass="grid md-max:gap-[16px] md:gap-[16px] indent__top"
 									/>
+									<h4 className="ttsubtitle ttsubtitle__top">Minimizing Business Interruption</h4>
+									<p>
+										For commercial properties, time is money. Every hour your business is closed due to water damage represents lost revenue and potentially lost customers. Our commercial water damage restoration services are designed to minimize downtime and get your business operational as quickly as possible. We work around your schedule when possible, offering after-hours and weekend services to reduce disruption to your operations.
+									</p>
+									<h4 className="ttsubtitle ttsubtitle__top">Large-Scale Water Damage Capabilities</h4>
+									<p>
+										Commercial water damage often involves larger areas and more complex scenarios than residential projects. Our team has the equipment, personnel, and experience to handle large-scale restoration projects. We have multiple truck-mounted extraction units, dozens of commercial dehumidifiers and air movers, and the staff to deploy them effectively. Whether you have 1,000 square feet or 100,000 square feet of water damage, we can handle it.
+									</p>
+									<h4 className="ttsubtitle ttsubtitle__top">Working With Commercial Insurance</h4>
+									<p>
+										Commercial property insurance claims can be complex, involving multiple parties, detailed documentation requirements, and thorough loss assessments. Our experienced team has worked with countless commercial insurance claims and understands what documentation is needed. We provide detailed moisture readings, photographic documentation, itemized estimates, and progress reports. We can work directly with your insurance adjuster to ensure your claim is processed efficiently and fairly.
+									</p>
+									<h4 className="ttsubtitle ttsubtitle__top">Specialized Equipment for Commercial Projects</h4>
+									<p>
+										Commercial water damage restoration requires industrial-grade equipment. We invest in the best technology available to ensure efficient, thorough restoration. Our equipment includes truck-mounted extraction systems that can remove thousands of gallons per hour, commercial dehumidifiers designed for large spaces, high-velocity air movers that create optimal drying conditions, moisture detection equipment including infrared cameras, and industrial air scrubbers for improved air quality during restoration.
+									</p>
 									<PromoLayout
 										dataText="Request a bid for your next commercial water damage restoration project from our professional, experienced restoration company today!"
 										dataScrImg="../images/services/promo01-img01.png"

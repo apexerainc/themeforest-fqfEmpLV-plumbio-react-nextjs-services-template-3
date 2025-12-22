@@ -6,14 +6,14 @@ export const BoxIcon2Data = [
 	{
 		id: 1,
 		icon: `icon-2891086`,
-		title: `Plumbing Specialists`,
+		title: `Restoration Specialists`,
 		text: `Our team will work intelligently to come up with the optimal solution and then execute it perfectly.`
 	},
 	{
 		id: 2,
 		icon: `icon-3731419`,
 		title: `A Friendly Face`,
-		text: `We'll always take the time to explain what you can do to keep your plumbing system as well as possible.`
+		text: `We'll always take the time to explain what you can do to keep your property protected and maintained.`
 	},
 	{
 		id: 3,
@@ -33,7 +33,7 @@ const TabsIndex__item1 = () => {
 						dataMaxWidth="422px"
 					/>
 					<p>
-						Our approach has been simple. Provide a competitive price using qualified plumbers with no hidden fees backed by a 100% guarantee on workmanship. Our plumbers are available now for any plumbing repairs or installation services for your home or business.
+						Our approach has been simple. Provide competitive pricing using certified restoration specialists with no hidden fees backed by a 100% guarantee on workmanship. Our restoration specialists are available now for any water damage restoration or emergency services for your home or business.
 					</p>
 						<ul className="list__type1 lg-max:mt-[19px] lg:mt-[33px]">
 						<li>We offer options for pricing on every repair</li>

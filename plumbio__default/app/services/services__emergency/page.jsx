@@ -63,6 +63,18 @@ export default function ServicesEmergency() {
 							<p>
 							Whether you have ceiling leaks, wall water damage, or moisture intrusion from any source, we provide a reliable complete restoration service for all your water damage needs. Our specialists can assess, extract, dry, and restore your property to pre-damage condition.
 							</p>
+							<h4 className="ttsubtitle ttsubtitle__top">Why Immediate Response Matters</h4>
+							<p>
+								The first 24-48 hours after water damage occurs are critical. During this time, water spreads quickly through your property, being absorbed by building materials, furnishings, and personal belongings. Porous materials like drywall, insulation, and carpeting can become permanently damaged if not dried quickly. Secondary damage from mold growth can begin within 24-48 hours in the right conditions. The longer water sits, the more expensive and extensive the restoration becomes.
+							</p>
+							<h4 className="ttsubtitle ttsubtitle__top">Our Emergency Response Protocol</h4>
+							<p>
+								When you call our emergency line, our process begins immediately. You&apos;ll speak with a live person who will gather essential information about your situation. We dispatch our nearest available crew to your location with all necessary equipment. Upon arrival, our technicians conduct a rapid assessment to determine the extent of damage and begin immediate mitigation. We start water extraction right away, even while completing our full assessment. Throughout the process, we communicate with you about what we&apos;re finding and what steps we&apos;re taking.
+							</p>
+							<h4 className="ttsubtitle ttsubtitle__top">Emergency Services Coverage Area</h4>
+							<p>
+								Our emergency response teams serve the entire Bucks County region, including Doylestown, New Britain, Chalfont, Buckingham, and surrounding communities. We maintain multiple rapid response teams so we can provide fast service even during major weather events when water damage emergencies are most common. Our goal is to arrive at your property within 60 minutes of your call, day or night, weekdays, weekends, and holidays.
+							</p>
 							<PromoLayout
 								dataText="Request a bid for your next emergency water damage restoration from our professional, experienced restoration company today!"
 								dataScrImg="../images/services/promo01-img01.png"
