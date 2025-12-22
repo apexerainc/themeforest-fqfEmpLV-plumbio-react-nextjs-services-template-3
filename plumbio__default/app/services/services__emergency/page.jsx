@@ -45,9 +45,9 @@ export default function ServicesEmergency() {
 							A water damage emergency can happen with little or no warning. Whether it occurs during business hours, in the middle of the night, or over the weekend, immediate response is necessary to avoid a costly disaster. Our team of experienced and professional restoration specialists are available to provide emergency services to your property anytime, day or night.
 							</p>
 							<h4 className="ttsubtitle ttsubtitle__top">Emergency Water Extraction</h4>
-							<p>No one wants standing water in their property! When water damage suddenly occurs, it's no surprise that most people want immediate water extraction as soon as possible! Our 24/7 service is ready to handle your water emergency. If you notice water pooling in your property, wet carpets, or ceiling water damage, you may need immediate emergency water extraction and drying services.</p>
+							<p>No one wants standing water in their property! When water damage suddenly occurs, it&apos;s no surprise that most people want immediate water extraction as soon as possible! Our 24/7 service is ready to handle your water emergency. If you notice water pooling in your property, wet carpets, or ceiling water damage, you may need immediate emergency water extraction and drying services.</p>
 							<h4 className="ttsubtitle ttsubtitle__top">Sewage Backup Cleanup</h4>
-							<p>With over 25 years of knowledge we understand what it takes to safely cleanup sewage backups and we're here to help. From major sewage emergencies affecting your whole property to minor backup issues, we have the equipment and expertise to clean and sanitize your property in a fast and efficient manner, limiting the damage and health risks. Whether you're a residential home or a large commercial facility, we have the expertise and equipment needed for safe sewage cleanup.</p>
+							<p>With over 25 years of knowledge we understand what it takes to safely cleanup sewage backups and we&apos;re here to help. From major sewage emergencies affecting your whole property to minor backup issues, we have the equipment and expertise to clean and sanitize your property in a fast and efficient manner, limiting the damage and health risks. Whether you&apos;re a residential home or a large commercial facility, we have the expertise and equipment needed for safe sewage cleanup.</p>
 							<h4 className="ttsubtitle ttsubtitle__top">Burst Pipe Water Damage</h4>
 							<p>
 								If a pipe has burst and water is flooding your property, immediate action is required. Burst pipes can cause extensive water damage in a very short time, affecting floors, walls, ceilings, and personal belongings.
@@ -57,7 +57,7 @@ export default function ServicesEmergency() {
 							</p>
 							<h4 className="ttsubtitle ttsubtitle__top">Storm and Flood Damage</h4>
 							<p>
-								If you're dealing with storm or flood damage to your home or business, call us immediately. We are experienced in all types of flood restoration including basement flooding, storm water intrusion, and natural disaster recovery. Regardless of the extent of the flooding or the condition of the property, we can help.
+								If you&apos;re dealing with storm or flood damage to your home or business, call us immediately. We are experienced in all types of flood restoration including basement flooding, storm water intrusion, and natural disaster recovery. Regardless of the extent of the flooding or the condition of the property, we can help.
 							</p>
 							<h4 className="ttsubtitle ttsubtitle__top">Ceiling and Wall Water Damage</h4>
 							<p>

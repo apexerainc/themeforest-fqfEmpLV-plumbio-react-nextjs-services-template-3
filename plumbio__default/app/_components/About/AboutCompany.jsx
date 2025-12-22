@@ -46,7 +46,7 @@ const AboutCompany = () => {
 								Rapid Water Damage Restoration serves Vancouver, WA to Portland, OR with professional, reliable water damage restoration solutions for residential and commercial clients.
 							</strong>
 							<p>
-								As a family-owned and operated business, we provide quality restoration service with a personal touch. Our 24-hour emergency service ensures we're always available when you need us most. Licensed in both Oregon (CCB 206927) and Washington (RAPIDWD792R8), we deliver exceptional service at competitive prices.
+								As a family-owned and operated business, we provide quality restoration service with a personal touch. Our 24-hour emergency service ensures we&apos;re always available when you need us most. Licensed in both Oregon (CCB 206927) and Washington (RAPIDWD792R8), we deliver exceptional service at competitive prices.
 							</p>
 							<div className={styles.signature__indent}>
 								<Signature

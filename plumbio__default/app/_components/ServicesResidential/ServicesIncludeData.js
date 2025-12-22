@@ -12,7 +12,7 @@ text: 'If you find that your property experiences water damage, professional str
 {
 id: 3,
 title: 'Mold Remediation:',
-text: 'Mold rarely occurs without a moisture problem, but when it does, you'll know it. There's nothing like discovering black mold in your walls, or breathing musty air in your home. If you're experiencing problems with mold after water damage, contact us and we'll send a specialist to your home to solve the problem.',
+text: "Mold rarely occurs without a moisture problem, but when it does, you'll know it. There's nothing like discovering black mold in your walls, or breathing musty air in your home. If you're experiencing problems with mold after water damage, contact us and we'll send a specialist to your home to solve the problem.",
 },
 {
 id: 4,
