@@ -43,10 +43,10 @@ const AboutCompany = () => {
 						/>
 						<div className={`${styles.custom__width}`}>
 							<strong className="base__color">
-								Rapid Water Damage Restoration serves Vancouver, WA to Portland, OR with professional, reliable water damage restoration solutions for residential and commercial clients.
+								Water Damage Repair and Restoration Pros - Doylestown provides professional, reliable water damage restoration, fire damage restoration, mold remediation, and reconstruction services for residential and commercial clients.
 							</strong>
 							<p>
-								As a family-owned and operated business, we provide quality restoration service with a personal touch. Our 24-hour emergency service ensures we&apos;re always available when you need us most. Licensed in both Oregon (CCB 206927) and Washington (RAPIDWD792R8), we deliver exceptional service at competitive prices.
+								As a family-owned and operated business, we provide quality restoration service with a personal touch. Our 24-hour emergency service ensures we&apos;re always available when you need us most. We deliver exceptional service at competitive prices throughout the Doylestown area.
 							</p>
 							<div className={styles.signature__indent}>
 								<Signature

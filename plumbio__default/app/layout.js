@@ -42,8 +42,8 @@ const fontIcons = localFont({
 	adjustFontFallback: false,
 });
 export const metadata = {
-  title: 'Rapid Water Damage Restoration - Vancouver, WA & Portland, OR',
-  description: 'Family-owned water damage restoration services in Vancouver, WA and Portland, OR. 24-hour emergency service covering Clark, Cowlitz, Multnomah, Clackamas, and Washington Counties.'
+  title: 'Water Damage Repair and Restoration Pros - Doylestown',
+  description: 'Professional water damage restoration services in Doylestown. 24-hour emergency service for water damage, fire damage, mold remediation, and reconstruction.'
 };
 export const viewport = {
 	themeColor: '#0c4c93',

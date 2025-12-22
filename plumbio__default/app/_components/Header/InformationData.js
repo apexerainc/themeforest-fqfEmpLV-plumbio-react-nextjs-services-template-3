@@ -4,14 +4,14 @@
 export const InformationData = [
 	{
 		id: 1,
-		text: '12323 NE 99th St, Suite 123, Vancouver, WA 98682',
+		text: 'Serving Doylestown and surrounding areas',
 		addclass: 'visible-xl',
 	},
 	{
 		id: 2,
 		title:'E-mail us:',
-		text:'service@rapidwaterdamage.com',
-		link:'mailto:service@rapidwaterdamage.com',
+		text:'service@waterdamageprosdoylestown.com',
+		link:'mailto:service@waterdamageprosdoylestown.com',
 		addclass: 'visible-xl',
 	},
 	{

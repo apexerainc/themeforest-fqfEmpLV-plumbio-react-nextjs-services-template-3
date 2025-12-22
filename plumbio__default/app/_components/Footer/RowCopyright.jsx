@@ -1,7 +1,7 @@
 import styles from './RowCopyright.module.css'
 const CopyrightHolder = (now) => (
 	<>
-		<div className={`${styles.footerCopyright} flex flex-wrap justify-center content-center items-center`}>&copy; {new Date().getFullYear()} Rapid Water Damage Restoration. All Rights Reserved. | OR CCB 206927 | WA RAPIDWD792R8</div>
+		<div className={`${styles.footerCopyright} flex flex-wrap justify-center content-center items-center`}>&copy; {new Date().getFullYear()} Water Damage Repair and Restoration Pros - Doylestown. All Rights Reserved.</div>
 	</>
 );
 export default CopyrightHolder;
