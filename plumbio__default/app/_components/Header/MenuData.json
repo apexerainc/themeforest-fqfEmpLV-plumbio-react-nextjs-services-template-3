@@ -44,6 +44,16 @@
         ]
     },
 {
+        "title": "Service Areas",
+        "path": "/service-areas",
+        "childrens": [
+            {
+                "title": "Doylestown, PA",
+                "path": "/service-areas/doylestown"
+            }
+        ]
+    },
+{
         "title": "Price",
         "path": "/price"
     },
